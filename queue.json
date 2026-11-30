@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "id": "wealth-gate-secret",
+    "name": "Wealth Gate Secret",
+    "vendor": "WGSECRET",
+    "category": "Spirituality & Astrology",
+    "niche": "sleep-based manifestation / law of attraction audio program",
+    "price": "low-ticket (official page)",
+    "summary": "A manifestation-themed audio program that blends sleep-focused neuroscience framing with a law-of-attraction angle, aimed at readers already interested in manifestation and abundance content.",
+    "best_for": "manifestation and law-of-attraction audiences looking for a new angle beyond affirmations",
+    "keywords": [
+      "wealth gate secret review",
+      "manifestation audio program",
+      "law of attraction sleep method",
+      "abundance manifestation guide"
+    ],
+    "clickbank_stats": {
+      "gravity": 8.7,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "balinese-soulmate-sketch",
+    "name": "Balinese Soulmate Sketch",
+    "vendor": "TRUELOVEOR",
+    "category": "Spirituality & Astrology",
+    "niche": "soulmate sketch reading with a Balinese channeling narrative",
+    "price": "low-ticket (official page)",
+    "summary": "A soulmate sketch offer built around a Balinese clifftop channeling story, delivering a personalized visual sketch alongside a narrative reading for people curious about psychic-style soulmate content.",
+    "best_for": "readers interested in psychic and soulmate-sketch content who like a distinctive cultural storytelling angle",
+    "keywords": [
+      "balinese soulmate sketch review",
+      "soulmate sketch reading",
+      "psychic soulmate drawing",
+      "online soulmate reading"
+    ],
+    "clickbank_stats": {
+      "gravity": 11.5,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "claudias-free-tarot-reading",
+    "name": "Claudia's Free Tarot Reading",
+    "vendor": "ARCANACIA1",
+    "category": "Spirituality & Astrology",
+    "niche": "free-to-start tarot reading funnel",
+    "price": "low-ticket (official page)",
+    "summary": "A free 5-card tarot draw presented by a self-described seventh-generation medium named Claudia, leading into a short personalized video reading for visitors curious about tarot.",
+    "best_for": "tarot-curious readers who want to try a free card draw before deciding whether to go deeper",
+    "keywords": [
+      "free tarot reading online",
+      "5 card tarot draw",
+      "online tarot reading review",
+      "personalized tarot video reading"
+    ],
+    "clickbank_stats": {
+      "gravity": 4.0,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "tarot-element-reading",
+    "name": "Tarot-Element Reading",
+    "vendor": "TAROTELE96",
+    "category": "Spirituality & Astrology",
+    "niche": "personalized tarot reading tied to the four classical elements",
+    "price": "low-ticket (official page)",
+    "summary": "A personalized tarot reading funnel that frames a reader's cards around the four classical elements (earth, air, fire, water) for a thematic take on a traditional tarot draw.",
+    "best_for": "tarot enthusiasts who enjoy a themed spin on a classic reading format",
+    "keywords": [
+      "tarot element reading review",
+      "elemental tarot reading",
+      "personalized tarot reading online",
+      "four elements tarot"
+    ],
+    "clickbank_stats": {
+      "gravity": 4.0,
+      "approval_required": false
+    }
+  }
+]
