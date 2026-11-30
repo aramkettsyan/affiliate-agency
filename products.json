@@ -11255,5 +11255,68 @@
       "online tarot reading review",
       "personalized tarot video reading"
     ]
+  },
+  {
+    "id": "true-love-tarot-reading",
+    "name": "True Love Tarot Reading",
+    "category": "Spirituality & Astrology",
+    "niche": "free love-focused tarot reading funnel",
+    "price": "low-ticket (official page)",
+    "affiliate_url": "https://hop.clickbank.net/?affiliate=aram094&vendor=LOVEREAD",
+    "rating": "N/A",
+    "clickbank_stats": {
+      "gravity": 4.4,
+      "approval_required": false
+    },
+    "summary": "A free love-themed tarot reading funnel aimed at readers curious about what the cards say about their relationships.",
+    "best_for": "tarot enthusiasts interested in a relationship-focused reading",
+    "keywords": [
+      "true love tarot reading review",
+      "love tarot reading online",
+      "free tarot reading relationships",
+      "tarot reading for love"
+    ]
+  },
+  {
+    "id": "wealth-activation-protocol",
+    "name": "Wealth Activation Protocol",
+    "category": "Spirituality & Astrology",
+    "niche": "wealth manifestation program pitched as an 'activation protocol'",
+    "price": "low-ticket (official page)",
+    "affiliate_url": "https://hop.clickbank.net/?affiliate=aram094&vendor=WACTIVATE",
+    "rating": "N/A",
+    "clickbank_stats": {
+      "gravity": 4.9,
+      "approval_required": false
+    },
+    "summary": "A wealth-manifestation program framed as a step-by-step 'activation protocol' for abundance and law-of-attraction audiences.",
+    "best_for": "manifestation and personal-development readers looking for a structured wealth-mindset routine",
+    "keywords": [
+      "wealth activation protocol review",
+      "wealth manifestation program",
+      "abundance activation routine",
+      "law of attraction wealth protocol"
+    ]
+  },
+  {
+    "id": "lucky-windows-luck-forecast",
+    "name": "Lucky Windows 2027 Luck Forecast",
+    "category": "Spirituality & Astrology",
+    "niche": "personalized BaZi/luck forecast reading",
+    "price": "low-ticket (official page)",
+    "affiliate_url": "https://hop.clickbank.net/?affiliate=aram094&vendor=LUCKYWINDW",
+    "rating": "N/A",
+    "clickbank_stats": {
+      "gravity": 3.8,
+      "approval_required": false
+    },
+    "summary": "A personalized luck-forecast reading based on BaZi astrology, reviewing the past year and projecting favorable windows for the year ahead.",
+    "best_for": "readers interested in Chinese astrology-style luck forecasts for the new year",
+    "keywords": [
+      "lucky windows luck forecast review",
+      "bazi luck reading",
+      "personalized luck forecast",
+      "chinese astrology reading 2027"
+    ]
   }
 ]
