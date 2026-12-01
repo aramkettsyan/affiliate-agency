@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "getmediadesk-pr-tool",
+    "name": "GetMediaDesk",
+    "vendor": "GETMDESK",
+    "category": "E-Business & E-Marketing",
+    "niche": "AI-assisted PR and media response tool",
+    "price": "subscription (official page)",
+    "summary": "A subscription tool that uses AI to help turn approved facts and talking points into ready-to-send replies for journalist media requests.",
+    "best_for": "small business owners, consultants and founders who want to respond to journalist requests faster without hiring a publicist",
+    "keywords": [
+      "getmediadesk review",
+      "ai journalist request tool",
+      "haro alternative software",
+      "pr outreach ai assistant"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.0,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "blame-the-hypothalamus",
+    "name": "Blame The Hypothalamus",
+    "vendor": "MANNIE0",
+    "category": "Health & Fitness",
+    "niche": "Weight-loss education guide",
+    "price": "low-ticket (official page)",
+    "summary": "An educational guide exploring how hypothalamus inflammation may influence metabolism, hunger and weight regain, aimed at readers who want to understand the biology behind stalled weight loss.",
+    "best_for": "people who have struggled with weight-loss plateaus or regain and want an educational, science-framed explanation before trying another diet",
+    "keywords": [
+      "blame the hypothalamus review",
+      "hypothalamus weight loss guide",
+      "why cant i lose weight science",
+      "metabolism and brain inflammation"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.0,
+      "approval_required": false
+    }
+  }
+]
