@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "id": "tara-lunar-soulmate-sketch",
+    "name": "Tara Lunar's Soulmate Sketch",
+    "vendor": "SOULVOICE",
+    "category": "Spirituality",
+    "niche": "Astrology / Psychics",
+    "price": "low-ticket (official page)",
+    "summary": "A personalized soulmate sketch and reading funnel built around astrology-based profiling of a person's future partner.",
+    "best_for": "People curious about astrology-based relationship readings who enjoy personalized psychic-style content as entertainment.",
+    "keywords": [
+      "soulmate sketch reading",
+      "astrology soulmate drawing",
+      "psychic soulmate sketch",
+      "personalized love reading"
+    ],
+    "clickbank_stats": {
+      "gravity": 30.9,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "eastern-astrology-language-reading",
+    "name": "Eastern Astrology Language Reading",
+    "vendor": "ASTROLAN",
+    "category": "Spirituality",
+    "niche": "Astrology",
+    "price": "low-ticket (official page)",
+    "summary": "A personalized Eastern-astrology themed reading that translates a person's birth details into a narrative chart report.",
+    "best_for": "Astrology fans who want an Eastern/Asian-tradition spin on a personalized birth chart reading as entertainment.",
+    "keywords": [
+      "eastern astrology reading",
+      "asian astrology chart",
+      "personalized astrology report",
+      "birth chart reading"
+    ],
+    "clickbank_stats": {
+      "gravity": 51.7,
+      "approval_required": false
+    }
+  }
+]
