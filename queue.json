@@ -1,41 +1,101 @@
 [
   {
-    "id": "tara-lunar-soulmate-sketch",
-    "name": "Tara Lunar's Soulmate Sketch",
-    "vendor": "SOULVOICE",
-    "category": "Spirituality",
-    "niche": "Astrology / Psychics",
+    "id": "how-do-i-get-him-back",
+    "name": "How Do I Get Him Back?",
+    "vendor": "PUG17",
+    "category": "Self-Help",
+    "niche": "get-your-ex-back guide for women",
     "price": "low-ticket (official page)",
-    "summary": "A personalized soulmate sketch and reading funnel built around astrology-based profiling of a person's future partner.",
-    "best_for": "People curious about astrology-based relationship readings who enjoy personalized psychic-style content as entertainment.",
+    "summary": "A relationship-repair guide for women focused on practical steps for reconnecting with an ex-boyfriend or ex-husband.",
+    "best_for": "women going through a breakup who want a structured plan to reconnect with their ex",
     "keywords": [
-      "soulmate sketch reading",
-      "astrology soulmate drawing",
-      "psychic soulmate sketch",
-      "personalized love reading"
+      "how do i get him back review",
+      "get ex boyfriend back guide",
+      "relationship reconciliation for women",
+      "win him back program"
     ],
     "clickbank_stats": {
-      "gravity": 30.9,
+      "gravity": 1.0,
       "approval_required": false
     }
   },
   {
-    "id": "eastern-astrology-language-reading",
-    "name": "Eastern Astrology Language Reading",
-    "vendor": "ASTROLAN",
-    "category": "Spirituality",
-    "niche": "Astrology",
+    "id": "the-bonding-stages",
+    "name": "The Bonding Stages",
+    "vendor": "GUYSLIKE17",
+    "category": "Self-Help",
+    "niche": "relationship-building guide for women",
     "price": "low-ticket (official page)",
-    "summary": "A personalized Eastern-astrology themed reading that translates a person's birth details into a narrative chart report.",
-    "best_for": "Astrology fans who want an Eastern/Asian-tradition spin on a personalized birth chart reading as entertainment.",
+    "summary": "A staged relationship-building guide for women that walks through the phases of forming a lasting emotional connection with a partner.",
+    "best_for": "women who want a structured framework for building a deeper bond with a partner",
     "keywords": [
-      "eastern astrology reading",
-      "asian astrology chart",
-      "personalized astrology report",
-      "birth chart reading"
+      "the bonding stages review",
+      "relationship bonding guide for women",
+      "how to build emotional connection",
+      "stages of a healthy relationship"
     ],
     "clickbank_stats": {
-      "gravity": 51.7,
+      "gravity": 1.1,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "hidden-survival-food-farm",
+    "name": "Hidden Survival Food Farm",
+    "vendor": "SRVFARM",
+    "category": "Home & Garden",
+    "niche": "DIY backyard permaculture / food forest for preppers",
+    "price": "low-ticket (official page)",
+    "summary": "A DIY permaculture guide showing how to grow a self-sustaining backyard food forest as a long-term food-security project.",
+    "best_for": "homesteaders and preppers who want a low-maintenance, self-sustaining food source",
+    "keywords": [
+      "hidden survival food farm review",
+      "backyard food forest guide",
+      "permaculture for preppers",
+      "self sustaining garden diy"
+    ],
+    "clickbank_stats": {
+      "gravity": 1.6,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "capture-his-heart",
+    "name": "Capture His Heart and Make Him Love You Forever",
+    "vendor": "CAPTUREHIM",
+    "category": "Self-Help",
+    "niche": "dating/attraction guide for women",
+    "price": "low-ticket (official page)",
+    "summary": "A relationship guide for women covering communication and attraction techniques meant to build a lasting connection with a partner.",
+    "best_for": "women looking for practical dating and relationship-building techniques",
+    "keywords": [
+      "capture his heart review",
+      "how to make him love you",
+      "dating guide for women",
+      "relationship attraction techniques"
+    ],
+    "clickbank_stats": {
+      "gravity": 1.2,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "magnetic-messaging",
+    "name": "Magnetic Messaging",
+    "vendor": "TSBMAG",
+    "category": "Self-Help",
+    "niche": "texting/dating guide for men",
+    "price": "low-ticket (official page)",
+    "summary": "A texting-focused dating guide for men with scripted message sequences meant to build attraction with women met online.",
+    "best_for": "men who want concrete texting scripts for early-stage online dating conversations",
+    "keywords": [
+      "magnetic messaging review",
+      "texting guide for men dating",
+      "online dating text scripts",
+      "how to text women you meet online"
+    ],
+    "clickbank_stats": {
+      "gravity": 1.2,
       "approval_required": false
     }
   }

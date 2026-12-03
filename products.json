@@ -11528,5 +11528,68 @@
       "pharmacy tech practice exam",
       "real estate exam prep"
     ]
+  },
+  {
+    "id": "text-your-ex-back",
+    "name": "Text Your Ex Back",
+    "category": "Self-Help",
+    "niche": "get-your-ex-back texting guide",
+    "price": "low-ticket (official page)",
+    "affiliate_url": "https://hop.clickbank.net/?affiliate=aram094&vendor=TXTYOUREX",
+    "rating": "N/A",
+    "clickbank_stats": {
+      "gravity": 1.5,
+      "approval_required": false
+    },
+    "summary": "A texting-focused ex-back program that gives a structured sequence of messages meant to reopen contact with a former partner.",
+    "best_for": "people who want a step-by-step texting script for reconnecting with an ex",
+    "keywords": [
+      "text your ex back review",
+      "texting guide to get ex back",
+      "ex back text message program",
+      "how to text an ex back"
+    ]
+  },
+  {
+    "id": "hook-your-ex",
+    "name": "Hook Your Ex",
+    "category": "Self-Help",
+    "niche": "get-your-ex-back relationship guide",
+    "price": "low-ticket (official page)",
+    "affiliate_url": "https://hop.clickbank.net/?affiliate=aram094&vendor=HOOKEX",
+    "rating": "N/A",
+    "clickbank_stats": {
+      "gravity": 1.8,
+      "approval_required": false
+    },
+    "summary": "A reconciliation-focused ex-back guide aimed at both men and women who want a structured plan to reconnect with a former partner.",
+    "best_for": "readers going through a breakup who want a plan that works for either men or women",
+    "keywords": [
+      "hook your ex review",
+      "get your ex back program",
+      "ex back guide for men and women",
+      "relationship reconciliation plan"
+    ]
+  },
+  {
+    "id": "obsession-phrases",
+    "name": "Obsession Phrases",
+    "category": "Self-Help",
+    "niche": "communication/attraction guide for women",
+    "price": "low-ticket (official page)",
+    "affiliate_url": "https://hop.clickbank.net/?affiliate=aram094&vendor=OPHRASES",
+    "rating": "N/A",
+    "clickbank_stats": {
+      "gravity": 1.0,
+      "approval_required": false
+    },
+    "summary": "A phrase-based relationship guide for women built around specific wording meant to deepen a partner's emotional attachment.",
+    "best_for": "women looking for conversation and wording techniques to strengthen a relationship",
+    "keywords": [
+      "obsession phrases review",
+      "relationship phrases for women",
+      "how to deepen attraction with words",
+      "communication guide for couples"
+    ]
   }
 ]
