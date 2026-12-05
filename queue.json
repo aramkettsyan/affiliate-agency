@@ -1,45 +1,5 @@
 [
   {
-    "id": "hidden-survival-food-farm",
-    "name": "Hidden Survival Food Farm",
-    "vendor": "SRVFARM",
-    "category": "Home & Garden",
-    "niche": "DIY backyard permaculture / food forest for preppers",
-    "price": "low-ticket (official page)",
-    "summary": "A DIY permaculture guide showing how to grow a self-sustaining backyard food forest as a long-term food-security project.",
-    "best_for": "homesteaders and preppers who want a low-maintenance, self-sustaining food source",
-    "keywords": [
-      "hidden survival food farm review",
-      "backyard food forest guide",
-      "permaculture for preppers",
-      "self sustaining garden diy"
-    ],
-    "clickbank_stats": {
-      "gravity": 1.6,
-      "approval_required": false
-    }
-  },
-  {
-    "id": "capture-his-heart",
-    "name": "Capture His Heart and Make Him Love You Forever",
-    "vendor": "CAPTUREHIM",
-    "category": "Self-Help",
-    "niche": "dating/attraction guide for women",
-    "price": "low-ticket (official page)",
-    "summary": "A relationship guide for women covering communication and attraction techniques meant to build a lasting connection with a partner.",
-    "best_for": "women looking for practical dating and relationship-building techniques",
-    "keywords": [
-      "capture his heart review",
-      "how to make him love you",
-      "dating guide for women",
-      "relationship attraction techniques"
-    ],
-    "clickbank_stats": {
-      "gravity": 1.2,
-      "approval_required": false
-    }
-  },
-  {
     "id": "magnetic-messaging",
     "name": "Magnetic Messaging",
     "vendor": "TSBMAG",
