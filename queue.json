@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "tara-lunar-soulmate-sketch",
+    "name": "Tara Lunar Soulmate Sketch",
+    "vendor": "SOULVOICE",
+    "category": "Spirituality",
+    "niche": "soulmate sketch and reading quiz",
+    "price": "low-ticket (official page)",
+    "summary": "A quiz-based soulmate sketch service that turns a short questionnaire into a personalized illustrated portrait and reading, sold as entertainment.",
+    "best_for": "people who enjoy astrology and soulmate-themed personality quizzes for fun and self-reflection",
+    "keywords": ["soulmate sketch review", "tara lunar soulmate sketch", "personalized soulmate drawing", "soulmate quiz reading"],
+    "clickbank_stats": {"gravity": 28.5, "approval_required": false}
+  },
+  {
+    "id": "wealth-gate-secret",
+    "name": "Wealth Gate Secret",
+    "vendor": "WGSECRET",
+    "category": "Spirituality",
+    "niche": "sleep-based money manifestation audio",
+    "price": "low-ticket (official page)",
+    "summary": "A manifestation audio program that pairs a bedtime listening ritual with an ancient-secret framing, aimed at people drawn to law-of-attraction style wealth content.",
+    "best_for": "manifestation and law-of-attraction fans who want a passive, listen-while-you-sleep routine",
+    "keywords": ["wealth gate secret review", "manifestation sleep audio", "law of attraction money audio", "bedtime manifestation ritual"],
+    "clickbank_stats": {"gravity": 7.6, "approval_required": false}
+  },
+  {
+    "id": "balinese-soulmate-sketch",
+    "name": "Balinese Soulmate Sketch",
+    "vendor": "TRUELOVEOR",
+    "category": "Spirituality",
+    "niche": "soulmate sketch and reading quiz",
+    "price": "low-ticket (official page)",
+    "summary": "A soulmate sketch service built around a Balinese channeling storyline, turning a short quiz into a personalized illustrated portrait and reading for entertainment.",
+    "best_for": "people curious about soulmate sketch and psychic-style reading products as a fun, low-cost novelty",
+    "keywords": ["balinese soulmate sketch review", "soulmate sketch reading", "personalized soulmate portrait", "psychic soulmate quiz"],
+    "clickbank_stats": {"gravity": 10.2, "approval_required": false}
+  }
+]
