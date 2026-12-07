@@ -11759,5 +11759,47 @@
       "is my business sellable",
       "business exit readiness tool"
     ]
+  },
+  {
+    "id": "abundance-frequency",
+    "name": "Abundance Frequency",
+    "category": "Spirituality, New Age & Alternative Beliefs",
+    "niche": "frequency-based abundance manifestation audio",
+    "price": "low-ticket (official page)",
+    "affiliate_url": "https://hop.clickbank.net/?affiliate=aram094&vendor=AFREQ42",
+    "rating": "N/A",
+    "clickbank_stats": {
+      "gravity": 2.4,
+      "approval_required": false
+    },
+    "summary": "An audio-based manifestation offer designed for listeners who want a simple daily frequency routine aimed at abundance and wealth mindset.",
+    "best_for": "manifestation and personal-development audiences who prefer audio-based practices",
+    "keywords": [
+      "abundance frequency review",
+      "abundance audio manifestation",
+      "wealth frequency routine",
+      "manifestation audio program"
+    ]
+  },
+  {
+    "id": "urgent-millionaire-switch",
+    "name": "Urgent Millionaire Switch",
+    "category": "Spirituality, New Age & Alternative Beliefs",
+    "niche": "wealth mindset manifestation program",
+    "price": "low-ticket (official page)",
+    "affiliate_url": "https://hop.clickbank.net/?affiliate=aram094&vendor=UMSWITCH",
+    "rating": "N/A",
+    "clickbank_stats": {
+      "gravity": 2.9,
+      "approval_required": false
+    },
+    "summary": "A manifestation-style wealth program framed around flipping a mental 'switch' to shift toward an abundance mindset.",
+    "best_for": "personal-development readers interested in mindset-based approaches to wealth",
+    "keywords": [
+      "urgent millionaire switch review",
+      "millionaire mindset switch",
+      "wealth manifestation program",
+      "abundance mindset training"
+    ]
   }
 ]
