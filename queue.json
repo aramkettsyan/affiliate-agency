@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "id": "tara-lunars-soulmate-sketch",
+    "name": "Tara Lunar's Soulmate Sketch",
+    "vendor": "SOULVOICE",
+    "category": "Spirituality, New Age & Alternative Beliefs",
+    "niche": "astrology-based soulmate sketch and reading",
+    "price": "low-ticket (official page)",
+    "summary": "A soulmate sketch offer that pairs astrology-style storytelling with a personalized sketch, aimed at readers curious about who they might meet.",
+    "best_for": "astrology and romance-curious readers interested in soulmate sketch readings",
+    "keywords": [
+      "tara lunar soulmate sketch review",
+      "soulmate sketch astrology",
+      "personalized soulmate drawing",
+      "astrology soulmate reading"
+    ],
+    "clickbank_stats": {
+      "gravity": 29.8,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "wealth-gate-secret",
+    "name": "Wealth Gate Secret",
+    "vendor": "WGSECRET",
+    "category": "Spirituality, New Age & Alternative Beliefs",
+    "niche": "sleep-based wealth manifestation program",
+    "price": "low-ticket (official page)",
+    "summary": "A manifestation offer built around a nightly listening routine, pairing a storytelling angle with a simple sleep-time practice aimed at an abundance mindset.",
+    "best_for": "manifestation and personal-development audiences who like audio or sleep-based mindset routines",
+    "keywords": [
+      "wealth gate secret review",
+      "sleep manifestation audio",
+      "wealth mindset night routine",
+      "abundance manifestation program"
+    ],
+    "clickbank_stats": {
+      "gravity": 7.1,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "balinese-soulmate-sketch",
+    "name": "Balinese Soulmate Sketch",
+    "vendor": "TRUELOVEOR",
+    "category": "Spirituality, New Age & Alternative Beliefs",
+    "niche": "Balinese-themed soulmate sketch reading",
+    "price": "low-ticket (official page)",
+    "summary": "A soulmate sketch offer with a Balinese-inspired storyline, pairing a narrative lead-in with a personalized sketch deliverable.",
+    "best_for": "psychic and astrology audiences who enjoy soulmate sketch style readings with a fresh cultural angle",
+    "keywords": [
+      "balinese soulmate sketch review",
+      "soulmate sketch reading online",
+      "personalized soulmate sketch",
+      "psychic soulmate drawing"
+    ],
+    "clickbank_stats": {
+      "gravity": 9.6,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "tarot-element-reading",
+    "name": "Tarot-Element Reading",
+    "vendor": "TAROTELE96",
+    "category": "Spirituality, New Age & Alternative Beliefs",
+    "niche": "elemental-themed personalized tarot reading",
+    "price": "low-ticket (official page)",
+    "summary": "A personalized tarot reading themed around the four classical elements, generated from a short quiz funnel.",
+    "best_for": "tarot fans who enjoy a themed, personalized take on a classic reading",
+    "keywords": [
+      "tarot element reading review",
+      "elemental tarot reading online",
+      "personalized tarot reading",
+      "four elements tarot"
+    ],
+    "clickbank_stats": {
+      "gravity": 3.4,
+      "approval_required": false
+    }
+  }
+]
