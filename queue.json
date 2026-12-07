@@ -1,38 +1,62 @@
 [
   {
-    "id": "tara-lunar-soulmate-sketch",
-    "name": "Tara Lunar Soulmate Sketch",
-    "vendor": "SOULVOICE",
-    "category": "Spirituality",
-    "niche": "soulmate sketch and reading quiz",
+    "id": "autoreels-kit",
+    "name": "AutoReels Kit",
+    "vendor": "STINCO2000",
+    "category": "Software",
+    "niche": "faceless Instagram Reels automation (Windows)",
     "price": "low-ticket (official page)",
-    "summary": "A quiz-based soulmate sketch service that turns a short questionnaire into a personalized illustrated portrait and reading, sold as entertainment.",
-    "best_for": "people who enjoy astrology and soulmate-themed personality quizzes for fun and self-reflection",
-    "keywords": ["soulmate sketch review", "tara lunar soulmate sketch", "personalized soulmate drawing", "soulmate quiz reading"],
-    "clickbank_stats": {"gravity": 28.5, "approval_required": false}
+    "summary": "Windows software that writes, generates, edits, and schedules faceless Instagram Reels using AI, aimed at creators who don't want to be on camera.",
+    "best_for": "solo creators and small marketers who want to automate faceless short-form video without filming themselves",
+    "keywords": [
+      "autoreels kit review",
+      "faceless instagram reels software",
+      "ai reels automation tool",
+      "faceless video maker windows"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.0,
+      "approval_required": false
+    }
   },
   {
-    "id": "wealth-gate-secret",
-    "name": "Wealth Gate Secret",
-    "vendor": "WGSECRET",
-    "category": "Spirituality",
-    "niche": "sleep-based money manifestation audio",
+    "id": "eldt-cdl-training-for-truckers",
+    "name": "ELDT CDL Training for Truckers",
+    "vendor": "ELDTIOSELL",
+    "category": "Education",
+    "niche": "federally required CDL driver training",
     "price": "low-ticket (official page)",
-    "summary": "A manifestation audio program that pairs a bedtime listening ritual with an ancient-secret framing, aimed at people drawn to law-of-attraction style wealth content.",
-    "best_for": "manifestation and law-of-attraction fans who want a passive, listen-while-you-sleep routine",
-    "keywords": ["wealth gate secret review", "manifestation sleep audio", "law of attraction money audio", "bedtime manifestation ritual"],
-    "clickbank_stats": {"gravity": 7.6, "approval_required": false}
+    "summary": "FMCSA-registered Entry-Level Driver Training covering Class A, Class B, B-to-A, and Hazmat theory for new truck drivers at a flat $15 for all four courses.",
+    "best_for": "aspiring truck drivers who need federally required ELDT theory training before CDL testing",
+    "keywords": [
+      "eldt cdl training review",
+      "cdl theory training online",
+      "fmcsa eldt course",
+      "class a cdl training online"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.0,
+      "approval_required": false
+    }
   },
   {
-    "id": "balinese-soulmate-sketch",
-    "name": "Balinese Soulmate Sketch",
-    "vendor": "TRUELOVEOR",
-    "category": "Spirituality",
-    "niche": "soulmate sketch and reading quiz",
+    "id": "ai-career-defense",
+    "name": "AI Career Defense",
+    "vendor": "AICDSELLER",
+    "category": "Education",
+    "niche": "profession-specific AI job-security guides",
     "price": "low-ticket (official page)",
-    "summary": "A soulmate sketch service built around a Balinese channeling storyline, turning a short quiz into a personalized illustrated portrait and reading for entertainment.",
-    "best_for": "people curious about soulmate sketch and psychic-style reading products as a fun, low-cost novelty",
-    "keywords": ["balinese soulmate sketch review", "soulmate sketch reading", "personalized soulmate portrait", "psychic soulmate quiz"],
-    "clickbank_stats": {"gravity": 10.2, "approval_required": false}
+    "summary": "A set of 45 profession-specific guides aimed at helping workers understand and respond to AI's impact on their specific job.",
+    "best_for": "workers worried about AI automation who want profession-specific, practical guidance",
+    "keywords": [
+      "ai career defense review",
+      "ai proof your career",
+      "protect your job from ai",
+      "ai job security guide"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.0,
+      "approval_required": false
+    }
   }
 ]
