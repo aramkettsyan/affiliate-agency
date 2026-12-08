@@ -1,81 +1,101 @@
 [
   {
-    "id": "tara-lunars-soulmate-sketch",
-    "name": "Tara Lunar's Soulmate Sketch",
-    "vendor": "SOULVOICE",
+    "id": "psychic-chat-veronique",
+    "name": "Psychic Chat Reading by Psychic Veronique",
+    "vendor": "CCPSYCHIC",
     "category": "Spirituality, New Age & Alternative Beliefs",
-    "niche": "astrology-based soulmate sketch and reading",
+    "niche": "live psychic chat reading",
     "price": "low-ticket (official page)",
-    "summary": "A soulmate sketch offer that pairs astrology-style storytelling with a personalized sketch, aimed at readers curious about who they might meet.",
-    "best_for": "astrology and romance-curious readers interested in soulmate sketch readings",
+    "summary": "A live psychic chat reading offer where 'Psychic Veronique' addresses questions about abundance, prosperity and life direction through text chat.",
+    "best_for": "psychic and spirituality audiences interested in a live, personalized chat-style reading",
     "keywords": [
-      "tara lunar soulmate sketch review",
-      "soulmate sketch astrology",
-      "personalized soulmate drawing",
-      "astrology soulmate reading"
+      "psychic veronique chat reading review",
+      "live psychic chat online",
+      "psychic chat reading service",
+      "online psychic reading review"
     ],
     "clickbank_stats": {
-      "gravity": 29.8,
+      "gravity": 0.4,
       "approval_required": false
     }
   },
   {
-    "id": "wealth-gate-secret",
-    "name": "Wealth Gate Secret",
-    "vendor": "WGSECRET",
+    "id": "lucy-tarot-love-wealth",
+    "name": "Lucy Tarot: Love & Wealth Tarot Reading Funnel",
+    "vendor": "CCLUCY",
     "category": "Spirituality, New Age & Alternative Beliefs",
-    "niche": "sleep-based wealth manifestation program",
+    "niche": "love and wealth themed tarot reading",
     "price": "low-ticket (official page)",
-    "summary": "A manifestation offer built around a nightly listening routine, pairing a storytelling angle with a simple sleep-time practice aimed at an abundance mindset.",
-    "best_for": "manifestation and personal-development audiences who like audio or sleep-based mindset routines",
+    "summary": "A tarot reading offer themed around love and wealth, where 'Lucy' performs a 5-card draw personalized to the reader's questions.",
+    "best_for": "tarot fans interested in a love-and-money focused personalized reading",
     "keywords": [
-      "wealth gate secret review",
-      "sleep manifestation audio",
-      "wealth mindset night routine",
-      "abundance manifestation program"
+      "lucy tarot reading review",
+      "love and wealth tarot reading",
+      "personalized 5 card tarot draw",
+      "online tarot reading for love"
     ],
     "clickbank_stats": {
-      "gravity": 7.1,
+      "gravity": 0.1,
       "approval_required": false
     }
   },
   {
-    "id": "balinese-soulmate-sketch",
-    "name": "Balinese Soulmate Sketch",
-    "vendor": "TRUELOVEOR",
+    "id": "tatiana-tarot-reading-course",
+    "name": "Tatiana Tarot Reading Course",
+    "vendor": "CCTAROTMMO",
     "category": "Spirituality, New Age & Alternative Beliefs",
-    "niche": "Balinese-themed soulmate sketch reading",
+    "niche": "tarot reading skills course",
     "price": "low-ticket (official page)",
-    "summary": "A soulmate sketch offer with a Balinese-inspired storyline, pairing a narrative lead-in with a personalized sketch deliverable.",
-    "best_for": "psychic and astrology audiences who enjoy soulmate sketch style readings with a fresh cultural angle",
+    "summary": "A tarot reading course taught by 'Tatiana' that walks beginners through learning to read tarot cards for themselves and others.",
+    "best_for": "tarot beginners who want to learn to read cards themselves rather than get a one-off reading",
     "keywords": [
-      "balinese soulmate sketch review",
-      "soulmate sketch reading online",
-      "personalized soulmate sketch",
-      "psychic soulmate drawing"
+      "tatiana tarot reading course review",
+      "learn to read tarot cards",
+      "beginner tarot course online",
+      "tarot reading training"
     ],
     "clickbank_stats": {
-      "gravity": 9.6,
+      "gravity": 0.6,
       "approval_required": false
     }
   },
   {
-    "id": "tarot-element-reading",
-    "name": "Tarot-Element Reading",
-    "vendor": "TAROTELE96",
+    "id": "praktical-money-magick",
+    "name": "Praktical Money Magick",
+    "vendor": "MAGICKMONY",
     "category": "Spirituality, New Age & Alternative Beliefs",
-    "niche": "elemental-themed personalized tarot reading",
+    "niche": "practical money-manifestation ritual program",
     "price": "low-ticket (official page)",
-    "summary": "A personalized tarot reading themed around the four classical elements, generated from a short quiz funnel.",
-    "best_for": "tarot fans who enjoy a themed, personalized take on a classic reading",
+    "summary": "A spirituality offer aimed at readers interested in using simple rituals and manifestation practices to bring more wealth and abundance into their life.",
+    "best_for": "manifestation and new-age audiences who like a practical, ritual-based approach to money mindset",
     "keywords": [
-      "tarot element reading review",
-      "elemental tarot reading online",
-      "personalized tarot reading",
-      "four elements tarot"
+      "praktical money magick review",
+      "money manifestation ritual program",
+      "wealth ritual spirituality offer",
+      "abundance ritual guide"
     ],
     "clickbank_stats": {
-      "gravity": 3.4,
+      "gravity": 0.8,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "soul-flame-reading",
+    "name": "Soul Flame Reading",
+    "vendor": "INDIVIDUA1",
+    "category": "Spirituality, New Age & Alternative Beliefs",
+    "niche": "personalized spiritual connection reading",
+    "price": "low-ticket (official page)",
+    "summary": "A personalized spiritual reading aimed at readers curious about a deep soul-level romantic connection, built for cold spirituality traffic.",
+    "best_for": "spirituality audiences interested in twin-flame or soul-connection style readings",
+    "keywords": [
+      "soul flame reading review",
+      "soul connection reading online",
+      "personalized spiritual reading",
+      "twin flame style reading"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.0,
       "approval_required": false
     }
   }
