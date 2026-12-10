@@ -1,1 +1,102 @@
-[]
+[
+  {
+    "id": "restful-tones-brainwave-app",
+    "name": "Restful Tones Brainwave Entrainment App",
+    "vendor": "MUSICMEFRE",
+    "category": "Self-Help",
+    "niche": "brainwave entrainment and meditation app for relaxation and sleep",
+    "price": "low-ticket (official page)",
+    "summary": "A subscription meditation and relaxation app with 415 recordings, brainwave entrainment, a custom sound mixer, meditation music and nature sounds, plus an optional MP3 bundle.",
+    "best_for": "listeners who want an ongoing library of meditation, sleep and relaxation audio on their phone",
+    "keywords": [
+      "restful tones app review",
+      "brainwave entrainment meditation app",
+      "relaxation sound app subscription",
+      "meditation and sleep sounds app"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.0,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "carlos-cavallo-womens-dating-relationships",
+    "name": "Carlos Cavallo's Women's Dating & Relationships",
+    "vendor": "203724420",
+    "category": "Self-Help",
+    "niche": "women's dating and relationship advice programs",
+    "price": "low-ticket (official page)",
+    "summary": "A set of relationship and dating programs for women, including Passion Phrases and Cupid Effect, aimed at helping women build and keep a healthy romantic connection.",
+    "best_for": "women looking for structured, practical dating and relationship advice",
+    "keywords": [
+      "carlos cavallo dating programs review",
+      "passion phrases review",
+      "women's relationship advice course",
+      "dating advice for women"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.0,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "stealth-attraction-guide",
+    "name": "Stealth Attraction",
+    "vendor": "PUATRAININ",
+    "category": "Self-Help",
+    "niche": "dating and attraction guide for men",
+    "price": "low-ticket (official page)",
+    "summary": "A dating and attraction guide created by pickup-artist trainer Richard La Ruina, aimed at helping men build the social skills and confidence to meet and connect with women.",
+    "best_for": "men who want structured social and conversational skills for dating",
+    "keywords": [
+      "stealth attraction review",
+      "richard la ruina dating guide",
+      "dating confidence course for men",
+      "attraction skills training"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.0,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "aquastiq-water-purification-stick",
+    "name": "Aquastiq Personal Water Purification Stick",
+    "vendor": "AQUASTIQ",
+    "category": "Home & Garden",
+    "niche": "personal water purification device for survival and outdoor use",
+    "price": "low-ticket (official page)",
+    "summary": "A compact personal water-purification \"stick\" that filters water on the go by drawing it through one end, aimed at hikers, campers and preparedness-minded buyers.",
+    "best_for": "outdoor, camping, hiking and emergency-preparedness buyers who want a simple portable water filter",
+    "keywords": [
+      "aquastiq water purification review",
+      "personal water filter stick",
+      "portable water purifier for camping",
+      "survival water filter device"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.0,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "casanovas-notebook-seduction-guide",
+    "name": "Casanova's Notebook",
+    "vendor": "CNOTEBOOK",
+    "category": "Self-Help",
+    "niche": "seduction and dating guide for men",
+    "price": "low-ticket (official page)",
+    "summary": "A dating and seduction guide series aimed at teaching men practical conversation and attraction techniques for meeting women.",
+    "best_for": "men looking for a structured, step-by-step dating and attraction guide",
+    "keywords": [
+      "casanova's notebook review",
+      "seduction guide for men",
+      "dating attraction techniques book",
+      "how to attract women guide"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.0,
+      "approval_required": false
+    }
+  }
+]
