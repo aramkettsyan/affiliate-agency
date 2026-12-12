@@ -12116,5 +12116,47 @@
       "personalized tarot card reading",
       "soul tarot reading review"
     ]
+  },
+  {
+    "id": "ai-visibility-audit-kit",
+    "name": "AI Visibility Audit Kit",
+    "category": "Business / Investing",
+    "niche": "Marketing & Freelance Tools",
+    "price": "low-ticket (official page)",
+    "affiliate_url": "https://hop.clickbank.net/?affiliate=aram094&vendor=ANSREADY",
+    "rating": "N/A",
+    "clickbank_stats": {
+      "gravity": 0.0,
+      "approval_required": false
+    },
+    "summary": "A packaged audit method, 20 questions, a scoring rubric, and a white-label report template, for freelancers and agencies to check how visible a client's website is to AI tools like ChatGPT.",
+    "best_for": "freelance marketers and small agencies who want a ready-made service offering around AI search visibility",
+    "keywords": [
+      "AI visibility audit for websites",
+      "chatgpt seo audit template",
+      "freelance AI marketing audit kit",
+      "AI search visibility report template"
+    ]
+  },
+  {
+    "id": "auto-sales-career-courses",
+    "name": "Auto Sales Career Courses",
+    "category": "Career & Jobs",
+    "niche": "Career Training",
+    "price": "low-ticket (official page)",
+    "affiliate_url": "https://hop.clickbank.net/?affiliate=aram094&vendor=AUTOCOURSE",
+    "rating": "N/A",
+    "clickbank_stats": {
+      "gravity": 0.0,
+      "approval_required": false
+    },
+    "summary": "A bundle of six high-ticket online courses covering different auto sales career paths, from dealership sales to finance and insurance management.",
+    "best_for": "people looking to start or advance a career in automotive sales, finance, or dealership roles",
+    "keywords": [
+      "auto sales career training course",
+      "car dealership sales training online",
+      "F and I manager certification course",
+      "how to become a car salesman"
+    ]
   }
 ]
