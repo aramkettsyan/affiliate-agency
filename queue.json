@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "personal-tarot-card",
+    "name": "Personal Tarot Card",
+    "vendor": "BIRTHTAROT",
+    "category": "Spirituality & Astrology",
+    "niche": "Personalized tarot card reading",
+    "price": "low-ticket (official page)",
+    "summary": "A custom 23rd tarot card painted from the buyer's own birth date, delivered with a guide tracing its symbols across seven spiritual traditions.",
+    "best_for": "spirituality and tarot fans who want a personalized keepsake reading tied to their birth date rather than a generic deck",
+    "keywords": [
+      "personal tarot card reading",
+      "birth date tarot card",
+      "custom tarot card gift",
+      "personal tarot card review"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.0,
+      "approval_required": false
+    }
+  }
+]
