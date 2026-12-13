@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": "wealth-gate-secret",
+    "name": "Wealth Gate Secret",
+    "vendor": "wgsecret",
+    "category": "Spirituality, New Age & Alternative Beliefs",
+    "niche": "wealth manifestation / sleep audio",
+    "price": "low-ticket (official page)",
+    "summary": "A sleep-focused audio program pitched as a \"wealth manifestation\" tool, in the same law-of-attraction style as other manifestation audios.",
+    "best_for": "people who already enjoy manifestation or law-of-attraction audio programs and want a bedtime-listening format",
+    "keywords": [
+      "wealth gate secret review",
+      "wealth manifestation audio",
+      "sleep and manifest money",
+      "law of attraction audio program"
+    ],
+    "clickbank_stats": {
+      "gravity": 6.1,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "balinese-soulmate-sketch",
+    "name": "Balinese Soulmate Sketch",
+    "vendor": "TRUELOVEOR",
+    "category": "Spirituality, New Age & Alternative Beliefs",
+    "niche": "soulmate sketch / astrology art",
+    "price": "low-ticket (official page)",
+    "summary": "A soulmate-sketch offer with a Bali-inspired storytelling angle that delivers a personalized illustration based on the buyer's details.",
+    "best_for": "people who enjoy novelty soulmate-sketch readings and like a distinct cultural storytelling hook",
+    "keywords": [
+      "balinese soulmate sketch review",
+      "soulmate sketch drawing",
+      "personalized soulmate art",
+      "soulmate sketch offers compared"
+    ],
+    "clickbank_stats": {
+      "gravity": 9.2,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "the-simple-slim-kitchen",
+    "name": "The Simple Slim Kitchen",
+    "vendor": "JMROSA2",
+    "category": "Cooking, Food & Wine",
+    "niche": "30-day meal plan / easy recipes",
+    "price": "low-ticket (official page)",
+    "summary": "A 30-day meal-planning system built around 62 simple recipes, with shopping lists and prep routines for people who want an easier everyday eating plan.",
+    "best_for": "busy home cooks who want a straightforward, no-fuss meal plan rather than a strict diet protocol",
+    "keywords": [
+      "simple slim kitchen review",
+      "30 day meal plan easy recipes",
+      "simple meal prep plan",
+      "easy weeknight recipes bundle"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.2,
+      "approval_required": false
+    }
+  }
+]
