@@ -4367,5 +4367,37 @@
         "a": "Many essential oils, including eucalyptus, wintergreen, tea tree and concentrated citrus oil, can be toxic to cats, so don't apply them where your cat will touch or lick. Texture deterrents such as double-sided tape or foil, plus putting all food away, are safer and more reliable than scents."
       }
     ]
+  },
+  {
+    "id": "why-does-my-furnace-keep-turning-on-and-off",
+    "title": "Why Does My Furnace Keep Turning On and Off? (Short Cycling Causes and Fixes)",
+    "summary": "What furnace short cycling looks like, the six most common causes from clogged filters to oversized units, what homeowners can safely check, and when to call a technician.",
+    "keywords": [
+      "why does my furnace keep turning on and off",
+      "furnace short cycling causes",
+      "furnace turns off after a few minutes",
+      "furnace keeps cycling on and off in cold weather"
+    ],
+    "related_product_id": "homeowners-hvac-guide",
+    "date": "2026-12-14",
+    "also_link_from": [
+      "why-is-my-furnace-blowing-cold-air",
+      "upstairs-hotter-than-downstairs-ac-on",
+      "how-to-keep-pipes-from-freezing-during-power-outage"
+    ],
+    "faqs": [
+      {
+        "q": "How often should a furnace cycle on and off?",
+        "a": "A typical furnace runs heating cycles of roughly 10 to 15 minutes and, on a cold day, may run about three to eight cycles per hour. Cycles of only two to five minutes that repeat constantly usually point to a problem such as a dirty filter, thermostat issue or overheating."
+      },
+      {
+        "q": "Can a dirty air filter cause a furnace to short cycle?",
+        "a": "Yes, and it is the most common cause. A clogged filter restricts airflow, the heat exchanger overheats, and the high-limit safety switch shuts the burners off early. Replacing the filter often stops the short cycling within a cycle or two."
+      },
+      {
+        "q": "Is furnace short cycling dangerous?",
+        "a": "It is mainly a wear-and-efficiency problem, but repeated overheating stresses the heat exchanger, and a cracked heat exchanger can leak carbon monoxide. Keep working CO alarms in the home and have a licensed HVAC technician diagnose short cycling that continues after you've changed the filter and cleared the vents."
+      }
+    ]
   }
 ]
