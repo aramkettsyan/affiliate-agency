@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "id": "mighty-k9-dog-joint-support",
+    "name": "Mighty-K9 Dog Joint Support",
+    "vendor": "MIGHTYK9",
+    "category": "Home & Garden",
+    "niche": "dog joint supplement / senior dog mobility",
+    "price": "low-ticket (official page)",
+    "summary": "A daily liquid supplement for dogs combining ESS60 and organic extra virgin olive oil, marketed to support joint comfort and mobility in aging dogs.",
+    "best_for": "owners of older dogs showing signs of stiffness who want an easy daily liquid add-in rather than pills",
+    "keywords": [
+      "mighty-k9 review",
+      "dog joint supplement",
+      "senior dog mobility supplement",
+      "liquid joint support for dogs"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.7,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "declutter-fast-home-organization",
+    "name": "Declutter Fast",
+    "vendor": "INORDER",
+    "category": "Home & Garden",
+    "niche": "home organization / decluttering guide",
+    "price": "low-ticket (official page)",
+    "summary": "A long-running ebook guide that walks readers through a simple system for decluttering their home quickly and keeping it organized.",
+    "best_for": "people feeling overwhelmed by clutter who want a straightforward, non-overwhelming system to reset their space",
+    "keywords": [
+      "declutter fast review",
+      "how to declutter your home",
+      "home organization ebook",
+      "simple decluttering system"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.9,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "ideas4landscaping-designs",
+    "name": "Ideas4Landscaping",
+    "vendor": "IDEAS4LAND",
+    "category": "Home & Garden",
+    "niche": "landscaping design ideas / yard inspiration",
+    "price": "low-ticket (official page)",
+    "summary": "A large collection of landscaping designs and videos aimed at homeowners who want inspiration and practical layouts for redoing their yard.",
+    "best_for": "homeowners planning a yard or garden redesign who want a big library of ready-made landscaping ideas",
+    "keywords": [
+      "ideas4landscaping review",
+      "landscaping design ideas",
+      "backyard landscaping inspiration",
+      "yard design plans"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.6,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "diy-smart-saw-cnc-woodworking",
+    "name": "DIY Smart Saw",
+    "vendor": "CNCWOOD",
+    "category": "Home & Garden",
+    "niche": "CNC/DIY woodworking tool guide",
+    "price": "low-ticket (official page)",
+    "summary": "A guide aimed at woodworking hobbyists on building and using a budget CNC-style cutting setup for more precise DIY projects.",
+    "best_for": "DIY woodworkers who want more precision in their cuts without buying expensive commercial equipment",
+    "keywords": [
+      "diy smart saw review",
+      "cnc woodworking guide",
+      "diy wood cutting tool plans",
+      "budget cnc router guide"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.3,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "chameleon-care-guide",
+    "name": "Chameleon Care Guide",
+    "vendor": "CHAMEGUIDE",
+    "category": "Home & Garden",
+    "niche": "exotic pet care / reptile keeping",
+    "price": "low-ticket (official page)",
+    "summary": "A niche care guide covering habitat setup, feeding, and health basics for pet chameleon owners, positioned as one of the few dedicated resources in this space.",
+    "best_for": "new or prospective chameleon owners who want a single reliable reference instead of scattered forum advice",
+    "keywords": [
+      "chameleon care guide review",
+      "how to care for a pet chameleon",
+      "chameleon habitat setup",
+      "chameleon feeding guide"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.5,
+      "approval_required": false
+    }
+  },
+  {
+    "id": "tiny-house-made-easy",
+    "name": "Tiny House Made Easy",
+    "vendor": "TINYHOUSEY",
+    "category": "Home & Garden",
+    "niche": "tiny house building plans / downsizing",
+    "price": "low-ticket (official page)",
+    "summary": "A guide and plan set for people interested in building their own tiny house, covering planning, layout, and construction basics for a smaller footprint home.",
+    "best_for": "people exploring the tiny house lifestyle who want a structured starting point for planning their build",
+    "keywords": [
+      "tiny house made easy review",
+      "tiny house plans",
+      "how to build a tiny house",
+      "tiny house construction guide"
+    ],
+    "clickbank_stats": {
+      "gravity": 0.4,
+      "approval_required": false
+    }
+  }
+]
