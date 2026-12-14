@@ -12263,5 +12263,47 @@
       "diy woodworking project plans",
       "beginner woodworking blueprints"
     ]
+  },
+  {
+    "id": "declutter-fast-home-organization",
+    "name": "Declutter Fast",
+    "category": "Home & Garden",
+    "niche": "home organization / decluttering guide",
+    "price": "low-ticket (official page)",
+    "affiliate_url": "https://hop.clickbank.net/?affiliate=aram094&vendor=INORDER",
+    "rating": "N/A",
+    "clickbank_stats": {
+      "gravity": 0.9,
+      "approval_required": false
+    },
+    "summary": "A long-running ebook guide that walks readers through a simple system for decluttering their home quickly and keeping it organized.",
+    "best_for": "people feeling overwhelmed by clutter who want a straightforward, non-overwhelming system to reset their space",
+    "keywords": [
+      "declutter fast review",
+      "how to declutter your home",
+      "home organization ebook",
+      "simple decluttering system"
+    ]
+  },
+  {
+    "id": "ideas4landscaping-designs",
+    "name": "Ideas4Landscaping",
+    "category": "Home & Garden",
+    "niche": "landscaping design ideas / yard inspiration",
+    "price": "low-ticket (official page)",
+    "affiliate_url": "https://hop.clickbank.net/?affiliate=aram094&vendor=IDEAS4LAND",
+    "rating": "N/A",
+    "clickbank_stats": {
+      "gravity": 0.6,
+      "approval_required": false
+    },
+    "summary": "A large collection of landscaping designs and videos aimed at homeowners who want inspiration and practical layouts for redoing their yard.",
+    "best_for": "homeowners planning a yard or garden redesign who want a big library of ready-made landscaping ideas",
+    "keywords": [
+      "ideas4landscaping review",
+      "landscaping design ideas",
+      "backyard landscaping inspiration",
+      "yard design plans"
+    ]
   }
 ]
