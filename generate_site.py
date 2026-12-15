@@ -124,6 +124,17 @@ ICONS = [
 ]
 
 
+def _optional_json(name, default):
+    return load_json(name) if (ROOT / name).exists() else default
+
+
+VIS = _optional_json("visibility.json", {})          # which pages stay out of Google, and duplicate canonicals
+TOPICS = _optional_json("topics.json", [])           # woodworking/DIY hub sections (the site's main subject)
+HIDDEN = set(VIS.get("noindex_products", []))
+HIDDEN_ROUNDUPS = set(VIS.get("noindex_roundups", []))
+CANONICAL_TO = VIS.get("canonical_to", {})
+
+
 def icon_for(product):
     hay = f"{product.get('niche','')} {product.get('category','')} {product.get('name','')}".lower()
     for key, emoji, color in ICONS:
@@ -169,7 +180,21 @@ def template_article(product):
             + (f"<h2>Things to keep in mind</h2><ul>{cons}</ul>" if cons else ""))
 
 
+# Old template closing line, which endorsed products nobody here has used. Rewritten at build time so
+# hundreds of content files don't get a false "updated today" date.
+_TEMPLATE_VERDICT = re.compile(
+    r"is a solid option in the (.*?) space for the right person\."
+    r"(?: Because it's sold through ClickBank,\s*it's backed by a 60-day money-back guarantee, so trying it is low-risk\.)?", re.S)
+
+
 def article_body(product, config):
+    return _TEMPLATE_VERDICT.sub(
+        "may be worth a look if it matches what you need, but we haven't used it ourselves, so this page is a "
+        "summary of public information and not a hands-on test. ClickBank handles the order and refunds.",
+        _article_body(product, config))
+
+
+def _article_body(product, config):
     return (custom_article(product)
             or (ai_article(product, config) if config.get("use_llm") else None)
             or template_article(product))
@@ -183,11 +208,10 @@ def faqs_for(product):
     name = product["name"]
     price = product.get("price", "")
     faqs = []
-    faqs.append((f"Is {name} legit or a scam?",
-                 f"{name} is a real product sold through ClickBank, a trusted retailer that has "
-                 f"operated since 1998 and handles secure payment and refunds. It is not a scam. "
-                 f"That said, treat the vendor's marketing claims with healthy skepticism and judge "
-                 f"it on whether it fits your needs."))
+    faqs.append((f"Is {name} legit?",
+                 f"{name} is sold through ClickBank, an established online retailer that handles the payment "
+                 f"and refund requests. That covers the order itself. It doesn't prove the vendor's marketing "
+                 f"claims, so check what is included on the order page and note the refund deadline."))
     faqs.append((f"Does {name} have a money-back guarantee?",
                  f"Yes. Because {name} is sold via ClickBank, it comes with ClickBank's standard "
                  f"60-day money-back guarantee, so you can request a refund within 60 days if it "
@@ -245,7 +269,9 @@ header.site .row{display:flex;align-items:center;justify-content:space-between;h
   display:grid;place-items:center;color:#fff;font-size:16px;font-weight:800}
 nav.main{display:flex;gap:18px;font-size:15px;font-weight:600}
 nav.main a{color:var(--muted)}nav.main a:hover{color:var(--ink);text-decoration:none}
-@media(max-width:640px){nav.main{gap:12px;font-size:13px}.logo{font-size:16px}}
+@media(max-width:640px){header.site{position:static}header.site .row{flex-direction:column;align-items:flex-start;height:auto;padding-top:10px;padding-bottom:10px;gap:8px}
+  nav.main{gap:8px 14px;font-size:14px;flex-wrap:wrap}.logo{font-size:17px}
+  table.cmp{display:block;overflow-x:auto}}
 .hero{background:linear-gradient(180deg,var(--soft),#fff);border-bottom:1px solid var(--line);padding:54px 0 40px}
 .hero h1{font-size:40px;line-height:1.12;margin:0 0 12px;letter-spacing:-.02em}
 .hero p{font-size:19px;color:var(--muted);margin:0;max-width:640px}
@@ -304,23 +330,24 @@ table.cmp th{background:var(--soft)}
 def header_html(config):
     name = e(config["site_name"])
     return f"""<header class="site"><div class="wrap row">
-<a class="logo" href="index.html"><span class="mark">SP</span>{name}</a>
+<a class="logo" href="index.html"><span class="mark">HB</span>{name}</a>
 <nav class="main">
-<a href="index.html">Home</a>
-<a href="best-guides.html">Comparisons</a>
+<a href="woodworking.html">Woodworking</a>
 <a href="guides.html">Guides</a>
+<a href="best-guides.html">Comparisons</a>
+<a href="all-reviews.html">Reviews</a>
 <a href="about.html">About</a>
 </nav></div></header>"""
 
 
 def footer_html(config, roundups):
     name = e(config["site_name"])
-    links = "".join(f'<a href="{r["id"]}.html">{e(r["title"].split(" (")[0])}</a>' for r in roundups[:5])
+    links = "".join(f'<a href="{r["id"]}.html">{e(r["title"].split(" (")[0])}</a>' for r in roundups[:5] if r["id"] not in HIDDEN_ROUNDUPS)
     return f"""<footer class="site"><div class="wrap">
 <div class="row">
 <div><h4>{name}</h4>
-<p style="color:var(--muted);font-size:14px;margin:0">{e(config['site_tagline'])}. We research popular
-products and write honest, plain-English reviews so you can decide with confidence.</p></div>
+<p style="color:var(--muted);font-size:14px;margin:0">{e(config['site_tagline'])}. Most reviews are
+based on public information, not hands-on testing, and we say what we couldn't confirm.</p></div>
 <div><h4>Popular guides</h4>{links}<a href="about.html">About &amp; how we review</a></div>
 </div>
 <div class="fine">{e(config['affiliate_disclosure'])}<br>&copy; {YEAR} {name}. Information is for general
@@ -361,7 +388,7 @@ document.addEventListener('click',function(ev){
 
 
 def page_shell(config, roundups, *, title, description, canonical, body,
-               og_type="article", schema_objs=None, image=None):
+               og_type="article", schema_objs=None, image=None, noindex=False):
     schema = ""
     for obj in (schema_objs or []):
         if obj:
@@ -374,7 +401,7 @@ def page_shell(config, roundups, *, title, description, canonical, body,
 <title>{e(title)}</title>
 <meta name="description" content="{e(description)}">
 <link rel="canonical" href="{e(canonical)}">
-<meta name="robots" content="index, follow">
+<meta name="robots" content="{"noindex, follow" if noindex else "index, follow"}">
 <meta property="og:type" content="{og_type}"><meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(description)}"><meta property="og:url" content="{e(canonical)}">
 <meta property="og:site_name" content="{e(config['site_name'])}">
@@ -420,20 +447,20 @@ ALL_PRODUCTS = []
 
 def render_article(product, config, roundups, related):
     slug = slugify(product["name"])
-    canonical = f"{config['base_url'].rstrip('/')}/{slug}.html"
+    canonical = f"{config['base_url'].rstrip('/')}/{CANONICAL_TO.get(slug, slug)}.html"
     first_date, last_date = content_dates(f"content/{product['id']}.html")
     emoji, color = icon_for(product)
     body_inner = article_body(product, config)
     faqs = faqs_for(product)
 
     crumb = (f'<div class="crumb"><a href="index.html">Home</a> › '
-             f'<a href="best-guides.html">Reviews</a> › {e(product["name"])}</div>')
+             f'<a href="all-reviews.html">Reviews</a> › {e(product["name"])}</div>')
     head = (f'<div class="ic" style="background:{color};width:48px;height:48px;font-size:26px;border-radius:12px">{emoji}</div>'
             if False else "")
     verdict = (f'<div class="verdict"><strong>Quick verdict</strong>'
                f'{e(product.get("summary",""))} Best for {e(product.get("best_for","the right buyer"))}. '
-               f'Backed by ClickBank\'s 60-day money-back guarantee.</div>')
-    byline = ('<div class="byline"><span class="av">HB</span> Reviewed by the Honest Buy Reviews editorial team · '
+               f'Sold through ClickBank, which handles refunds.</div>')
+    byline = ('<div class="byline"><span class="av">HB</span> By Honest Buy Reviews, from public information · '
               f'Updated {month_label(last_date)}</div>')
 
     img = image_for(product)
@@ -487,7 +514,7 @@ def render_article(product, config, roundups, related):
     return slug, page_shell(config, roundups, title=title,
                             description=product.get("summary", "")[:155], canonical=canonical,
                             body=body, schema_objs=[product_schema, faq_schema(faqs), crumb_schema],
-                            image=img_url)
+                            image=img_url, noindex=product["id"] in HIDDEN)
 
 
 def render_roundup(roundup, by_id, config, roundups):
@@ -524,8 +551,11 @@ def render_roundup(roundup, by_id, config, roundups):
     disclosure = f'<div class="disclosure">{e(config["affiliate_disclosure"])}</div>'
     byline = ('<div class="byline"><span class="av">HB</span> By the Honest Buy Reviews editorial team · '
               f'Updated {date.today().strftime("%B %Y")}</div>')
+    # hand-written comparison text, if this roundup has any
+    extra = ROOT / "content" / "roundups" / f"{roundup['id']}.html"
+    extra_html = f'<article>{extra.read_text(encoding="utf-8")}</article>' if extra.exists() else ""
     body = (crumb + f'<h1>{e(roundup["title"])}</h1>' + byline + disclosure
-            + f'<p style="font-size:19px;color:var(--muted)">{e(roundup["intro"])}</p>'
+            + f'<p style="font-size:19px;color:var(--muted)">{e(roundup["intro"])}</p>' + extra_html
             + '<h2>At a glance</h2>' + table + '<h2>The picks, reviewed</h2>' + blocks)
 
     crumb_schema = {
@@ -541,13 +571,16 @@ def render_roundup(roundup, by_id, config, roundups):
     }
     title = f'{roundup["title"]} | {config["site_name"]}'
     return page_shell(config, roundups, title=title, description=roundup["intro"][:155],
-                      canonical=canonical, body=body, schema_objs=[crumb_schema, list_schema])
+                      canonical=canonical, body=body, schema_objs=[crumb_schema, list_schema],
+                      noindex=roundup["id"] in HIDDEN_ROUNDUPS)
 
 
 def render_best_guides(roundups, config):
     canonical = f"{config['base_url'].rstrip('/')}/best-guides.html"
     cards = ""
     for r in roundups:
+        if r["id"] in HIDDEN_ROUNDUPS:
+            continue
         cards += (f'<div class="card"><h3><a href="{r["id"]}.html">{e(r["title"])}</a></h3>'
                   f'<p>{e(r["intro"])}</p>'
                   f'<a class="btn ghost block" href="{r["id"]}.html">Read guide</a></div>')
@@ -624,16 +657,71 @@ def render_guide(guide, config, roundups, by_id):
                            image=guide_img)
 
 
+def guide_card(g):
+    return (f'<div class="card"><h3><a href="{g["id"]}.html">{e(g["title"])}</a></h3>'
+            f'<p>{e(g.get("summary",""))}</p>'
+            f'<a class="btn ghost block" href="{g["id"]}.html">Read guide</a></div>')
+
+
+def topic_sections(guides):
+    by = {g["id"]: g for g in guides}
+    return "".join(f'<div class="section-title"><h2>{e(tp["title"])}</h2></div><div class="grid">'
+                   + "".join(guide_card(by[i]) for i in tp["guides"] if i in by) + '</div>' for tp in TOPICS)
+
+
+def render_woodworking(config, roundups, guides, by_id):
+    """Hub page for the site's main subject."""
+    canonical = f"{config['base_url'].rstrip('/')}/woodworking.html"
+    plan_ids = next((r["product_ids"] for r in roundups if r["id"] == "best-woodworking-plans"), [])
+    plans = "".join(product_card(by_id[i]) for i in plan_ids if i in by_id)
+    body = ('<div class="crumb"><a href="index.html">Home</a> › Woodworking</div>'
+            '<h1>Woodworking and DIY Guides</h1>'
+            '<p style="font-size:19px;color:var(--muted)">Start with the problem in front of you: a cracked top, '
+            'a gap in a joint, a damp shed or a garage too cold to glue in. Each guide covers the likely cause, '
+            'what to check first and how to fix it.</p>' + topic_sections(guides)
+            + '<div class="section-title"><h2>Thinking of buying plans?</h2>'
+            '<a href="best-woodworking-plans.html">See the comparison →</a></div>'
+            f'<div class="grid">{plans}</div>')
+    return page_shell(config, roundups, title=f'Woodworking and DIY Guides | {config["site_name"]}',
+                      description="Fix cracks, warping, joint gaps and blotchy stain, set up a small workshop, and plan sheds and outdoor builds.",
+                      canonical=canonical, body=body, og_type="website")
+
+
+def render_all_reviews(products, config, roundups):
+    """Plain list of every review, so the homepage doesn't have to carry hundreds of product cards."""
+    canonical = f"{config['base_url'].rstrip('/')}/all-reviews.html"
+
+    def listing(items):
+        seen = {slugify(p["name"]): p["name"] for p in items}
+        return "<ul>" + "".join(f'<li><a href="{s}.html">{e(n)}</a></li>'
+                                for s, n in sorted(seen.items(), key=lambda x: x[1].lower())) + "</ul>"
+    cats = {}
+    for p in products:
+        if p["id"] not in HIDDEN:
+            cats.setdefault(p.get("category", "Other"), []).append(p)
+    body = ('<div class="crumb"><a href="index.html">Home</a> › Reviews</div><h1>All Reviews</h1>'
+            '<p style="font-size:19px;color:var(--muted)">Every product page on the site, by category. Most are '
+            'summaries of public information, not hands-on tests.</p><article>'
+            + "".join(f'<h2>{e(c)}</h2>{listing(i)}' for c, i in sorted(cats.items(), key=lambda x: -len(x[1])))
+            + '<h2>Astrology, manifestation and alternative-energy offers</h2><p>We list these for completeness. '
+            'Treat readings as entertainment, and be very skeptical of any device said to make free energy.</p>'
+            + listing([p for p in products if p["id"] in HIDDEN]) + '</article>')
+    return page_shell(config, roundups, title=f'All Reviews | {config["site_name"]}',
+                      description="Every product review on the site, listed by category.",
+                      canonical=canonical, body=body, og_type="website")
+
+
 def render_guides_index(guides, config, roundups):
     canonical = f"{config['base_url'].rstrip('/')}/guides.html"
-    cards = "".join(
-        f'<div class="card"><h3><a href="{g["id"]}.html">{e(g["title"])}</a></h3>'
-        f'<p>{e(g.get("summary",""))}</p>'
-        f'<a class="btn ghost block" href="{g["id"]}.html">Read guide</a></div>' for g in guides)
+    in_topics = {gid for tp in TOPICS for gid in tp["guides"]}
+    rest = [g for g in reversed(guides) if g["id"] not in in_topics]
+    cards = "".join(guide_card(g) for g in rest)
     body = ('<div class="crumb"><a href="index.html">Home</a> › Guides</div>'
             '<h1>Guides &amp; How-Tos</h1>'
             '<p style="font-size:19px;color:var(--muted)">Practical, plain-English answers to the questions '
             'people actually ask &mdash; with our honest product picks where they help.</p>'
+            + topic_sections(guides)
+            + '<div class="section-title"><h2>Other how-to guides</h2></div>'
             + (f'<div class="grid">{cards}</div>' if cards else
                '<p style="color:var(--muted)">New guides are published regularly. Check back soon.</p>'))
     return page_shell(config, roundups, title=f'Guides &amp; How-Tos | {config["site_name"]}',
@@ -646,61 +734,57 @@ def render_about(config, roundups):
     body = f"""<div class="crumb"><a href="index.html">Home</a> › About</div>
 <h1>About {e(config['site_name'])}</h1>
 <p style="font-size:19px;color:var(--muted)">{e(config['site_tagline'])}.</p>
-<p>{e(config['site_name'])} exists to cut through the hype. The internet is full of over-promising sales
-pages, so our goal is simple: explain in plain English what a product actually is, who it's genuinely a
-good fit for, and what to watch out for &mdash; before you spend any money.</p>
-<h2>How we review</h2>
+<p>{e(config['site_name'])} focuses on woodworking and DIY: fixing common problems, setting up a small
+workshop, and deciding whether a set of plans is worth paying for. We also keep older guides and reviews on
+other topics.</p>
+<h2>How our reviews work</h2>
 <ul>
-<li><strong>We research the real product.</strong> We look at what each product offers, how it's delivered,
-its pricing model, and its refund policy.</li>
-<li><strong>We stay balanced.</strong> Every review includes honest downsides, not just positives. If
-something is entertainment or a supplement (not a medical treatment), we say so.</li>
-<li><strong>We prioritise trusted retailers.</strong> The products we feature are sold through ClickBank,
-an established online retailer that handles secure payment and offers a 60-day money-back guarantee.</li>
-<li><strong>We set realistic expectations.</strong> No product is magic. We tell you what consistent effort
-or setup a product actually requires.</li>
+<li><strong>Most reviews are not hands-on tests.</strong> They summarise public information such as the vendor's
+own page and ClickBank's listing. If we have used a product, the review will say so.</li>
+<li><strong>We separate claims from facts.</strong> Prices, plan counts and results quoted by a vendor are
+described as the vendor's claims.</li>
+<li><strong>We say what we couldn't confirm.</strong> Many vendors publish very little outside their sales page.</li>
+<li><strong>ClickBank handles the orders.</strong> It processes the payment and refund requests. Check the
+refund terms on the order page before you buy.</li>
 </ul>
 <h2>How we make money</h2>
-<p>{e(config['affiliate_disclosure'])} This never changes our honest assessment &mdash; we'd rather you find
-the right product (or skip one that isn't for you) than make a quick commission.</p>
+<p>{e(config['affiliate_disclosure'])} That gives us a reason to want you to buy, so weigh our reviews with
+that in mind. Where a free option will do the job, we try to say so.</p>
 <h2>Important note</h2>
 <p>We are an independent review site, not the manufacturer or seller of any product featured. For
 health-related products, our content is general information only and is not medical advice &mdash; always
 consult a qualified professional. Always verify current details on the official product page before buying.</p>
 <div class="cta-box"><a class="btn" href="best-guides.html">Browse our best guides →</a></div>"""
     return page_shell(config, roundups, title=f'About Us | {config["site_name"]}',
-                      description=f"How {config['site_name']} researches and reviews products honestly.",
+                      description=f"How {config['site_name']} puts its guides and reviews together, and how it makes money.",
                       canonical=canonical, body=body, og_type="website")
 
 
 def render_index(products, config, roundups, by_id):
     canonical = config["base_url"]
-    # group products by category for tidy sections
-    cats = {}
-    for p in products:
-        cats.setdefault(p.get("category", "Other"), []).append(p)
-
     featured = ""
-    for r in roundups[:4]:
+    for r in [r for r in roundups if r["id"] not in HIDDEN_ROUNDUPS][:4]:
         featured += (f'<div class="card"><h3><a href="{r["id"]}.html">{e(r["title"])}</a></h3>'
-                     f'<p>{e(r["intro"][:120])}…</p>'
+                     f'<p>{e(r["intro"][:150].rsplit(" ", 1)[0])}…</p>'
                      f'<a class="btn ghost block" href="{r["id"]}.html">Compare picks</a></div>')
-
-    sections = ""
-    for cat, items in cats.items():
-        sections += (f'<div class="section-title"><h2>{e(cat)}</h2></div>'
-                     '<div class="grid">' + "".join(product_card(p) for p in items) + '</div>')
+    in_topics = {gid for tp in TOPICS for gid in tp["guides"]}
+    latest = [g for g in reversed(GUIDES_ALL) if g["id"] not in in_topics][:6]
 
     body = (f'<div class="disclosure">{e(config["affiliate_disclosure"])}</div>'
-            '<div class="section-title"><h2>Best guides &amp; comparisons</h2>'
+            + topic_sections(GUIDES_ALL)
+            + '<div class="section-title"><h2>Compare plans and courses</h2>'
             '<a href="best-guides.html">View all →</a></div>'
             f'<div class="grid">{featured}</div>'
-            + sections)
+            '<div class="section-title"><h2>Pets, garden and home</h2><a href="guides.html">All guides →</a></div>'
+            f'<div class="grid">{"".join(guide_card(g) for g in latest)}</div>'
+            '<p><a href="all-reviews.html">Browse all product reviews →</a></p>')
 
     # hero lives outside .wrap, so prepend a full-width block by wrapping manually
-    hero = (f'<section class="hero"><div class="wrap"><h1>{e(config["site_name"])}</h1>'
-            f'<p>{e(config["site_tagline"])}. Honest, plain-English reviews and side-by-side comparisons '
-            f'of popular products &mdash; so you can choose with confidence.</p></div></section>')
+    hero = (f'<section class="hero"><div class="wrap"><h1>Fix it, build it, or plan it properly</h1>'
+            f'<p>Straightforward woodworking and DIY guides for small workshops and weekend projects, plus '
+            f'reviews that tell you what a set of plans really includes.</p>'
+            f'<p style="margin-top:18px"><a class="btn" href="woodworking.html">Browse woodworking guides →</a></p>'
+            f'</div></section>')
 
     site_schema = {"@context": "https://schema.org", "@type": "WebSite",
                    "name": config["site_name"], "url": config["base_url"],
@@ -745,17 +829,21 @@ def main():
             strongest[slug] = (words, p)
     for slug, (_, p) in strongest.items():
         related = [q for q in products
-                   if slugify(q["name"]) != slug and q.get("category") == p.get("category")][:3]
+                   if slugify(q["name"]) != slug and q.get("category") == p.get("category")
+                   and q["id"] not in HIDDEN and slugify(q["name"]) not in CANONICAL_TO][:3]
         slug, page = render_article(p, config, roundups, related)
         (PUBLIC / f"{slug}.html").write_text(page, encoding="utf-8")
+        print(f"  + {slug}.html")
+        if p["id"] in HIDDEN or slug in CANONICAL_TO:
+            continue  # noindex and duplicate pages don't belong in the sitemap
         urls.append(f"{config['base_url'].rstrip('/')}/{slug}.html")
         lastmods[urls[-1]] = content_dates(f"content/{p['id']}.html")[1]
-        print(f"  + {slug}.html")
 
     # roundups
     for r in roundups:
         (PUBLIC / f"{r['id']}.html").write_text(render_roundup(r, by_id, config, roundups), encoding="utf-8")
-        urls.append(f"{config['base_url'].rstrip('/')}/{r['id']}.html")
+        if r["id"] not in HIDDEN_ROUNDUPS:
+            urls.append(f"{config['base_url'].rstrip('/')}/{r['id']}.html")
         print(f"  + {r['id']}.html (roundup)")
 
     # informational guides (problem-first articles)
@@ -768,10 +856,14 @@ def main():
 
     # static pages
     (PUBLIC / "best-guides.html").write_text(render_best_guides(roundups, config), encoding="utf-8")
+    (PUBLIC / "woodworking.html").write_text(render_woodworking(config, roundups, guides, by_id), encoding="utf-8")
+    (PUBLIC / "all-reviews.html").write_text(render_all_reviews(products, config, roundups), encoding="utf-8")
     (PUBLIC / "guides.html").write_text(render_guides_index(guides, config, roundups), encoding="utf-8")
     (PUBLIC / "about.html").write_text(render_about(config, roundups), encoding="utf-8")
     (PUBLIC / "index.html").write_text(render_index(products, config, roundups, by_id), encoding="utf-8")
-    urls += [f"{config['base_url'].rstrip('/')}/best-guides.html",
+    urls += [f"{config['base_url'].rstrip('/')}/woodworking.html",
+             f"{config['base_url'].rstrip('/')}/all-reviews.html",
+             f"{config['base_url'].rstrip('/')}/best-guides.html",
              f"{config['base_url'].rstrip('/')}/guides.html",
              f"{config['base_url'].rstrip('/')}/about.html"]
     print(f"  + index.html, best-guides.html, about.html  ({len(products)} products, {len(roundups)} guides)")
