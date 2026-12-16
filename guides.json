@@ -82,29 +82,38 @@
   },
   {
     "id": "what-size-shed-for-riding-lawn-mower",
-    "title": "What Size Shed Do You Need for a Riding Lawn Mower? A Practical Sizing Guide",
-    "summary": "How to calculate the right shed size for your specific mower, including the door width, ramp, and extra gear most sizing guides forget to mention.",
+    "title": "What Size Shed for a Riding Lawn Mower? Shed and Door Sizes",
+    "summary": "A 10x12 shed suits most riding mowers, but check the door first: a 42-inch mower can be 55 inches wide. Sizes, door widths and ramp lengths.",
     "keywords": [
       "what size shed for riding lawn mower",
       "shed size for riding mower",
       "how big a shed do I need for a lawn mower",
       "riding mower storage shed size"
     ],
-    "related_product_id": "my-shed-plans",
+    "related_product_id": "fitmyshed-plans",
     "date": "2026-07-01",
     "faqs": [
       {
-        "q": "What is the minimum door width for a riding lawn mower shed?",
-        "a": "The finished door opening should be at least 6 inches wider than your mower. Most residential tractors need a clear opening of 54–60 inches; large zero-turns often need 72 inches or more. A double door with a 6-foot total opening covers most mowers comfortably."
+        "q": "Will a riding mower fit in an 8x10 shed?",
+        "a": "A 42-inch lawn tractor usually will. The John Deere S100, for example, is 55.2 inches wide with the chute down and 69.7 inches long, and an 8x10 wood shed is roughly 89 by 113 inches inside. You won't have much room for anything else, and the door has to be wide enough. A 54-inch deck is better in a 10x12."
+      },
+      {
+        "q": "How wide should a shed door be for a riding mower?",
+        "a": "Take the mower's widest measurement and add about 6 inches. That comes to roughly 61 inches for a 42-inch John Deere S100 with its chute down and 74 inches for a 54-inch X380. Folding the chute up for storage cuts about 9 to 13 inches on the models we checked."
       },
       {
         "q": "Can I fit a riding mower and a push mower in a 10x12 shed?",
-        "a": "Yes, if you plan the layout carefully. Park the riding mower first, then use wall-mounted brackets or a corner space for the push mower. You will have limited room for anything else, so if you also need space for a snow blower or garden tools, size up to a 10x16 or 12x16."
+        "a": "Often, yes, if the riding mower has a 42-inch deck and parks to one side. With a 54-inch deck it gets tight, so tape the layout on your driveway first. A 10x16 gives you about 4 more feet of depth."
       },
       {
-        "q": "Do I need a ramp for a riding lawn mower shed?",
-        "a": "Almost always yes. Riding mowers cannot roll over a raised threshold, so you need a ramp wide enough to match the mower's tire track and long enough to keep the belly deck from scraping. A 6–8 foot ramp with a gradual slope works for most mowers. Setting the shed floor at or near ground level during construction eliminates the ramp issue entirely."
+        "q": "How long should a shed ramp be for a riding mower?",
+        "a": "Multiply the floor height by 8 for a 1:8 slope, so an 8-inch-high floor needs a ramp about 64 inches long. Multiply by 12 if your mower's deck sits low, and check the slope limit in the manual."
       }
+    ],
+    "also_link_from": [
+      "how-to-level-shed-base-on-sloped-ground",
+      "why-is-my-shed-wet-inside-condensation",
+      "do-i-need-a-permit-to-build-a-shed"
     ]
   },
   {
