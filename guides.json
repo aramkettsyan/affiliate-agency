@@ -1603,29 +1603,35 @@
   },
   {
     "id": "do-i-need-a-permit-to-build-a-shed",
-    "title": "Do I Need a Permit to Build a Shed? Here's How to Actually Find Out",
-    "summary": "Shed permit thresholds usually fall between 100 and 200 square feet, but power, height, foundation type, and your specific city's rules can all change the answer — here's how to check for your own build.",
+    "title": "Do I Need a Permit to Build a Shed? Size Limits, Triggers and How to Check",
+    "summary": "The model residential code exempts one-story detached sheds up to 200 sq ft, but many towns (and California) use 120 sq ft, and wiring, plumbing, height, living use and zoning can still require approval. Size table, checklist and the questions to ask your building department.",
     "keywords": [
       "do i need a permit to build a shed",
-      "shed permit requirements by size",
       "what size shed needs a permit",
-      "home renovation permit checklist"
+      "shed permit 120 vs 200 square feet",
+      "10x12 shed permit",
+      "shed permit requirements by size"
     ],
     "related_product_id": "permitpal",
     "date": "2026-08-30",
     "faqs": [
       {
         "q": "What size shed can I build without a permit?",
-        "a": "There's no single national number, but many local codes exempt one-story detached accessory structures of 200 square feet or less. Some cities set a lower bar, closer to 100 square feet, while others allow up to 200, so check your specific city or county's rule rather than assuming a nationwide standard."
+        "a": "It depends on your town's adopted code. The 2021 International Residential Code exempts one-story detached accessory structures up to 200 square feet, while the International Building Code and California's residential code use 120 square feet. Check your city or county's own rule before building."
       },
       {
-        "q": "Does adding electricity to a shed always require a permit?",
-        "a": "In most jurisdictions, yes. Running power or plumbing to a shed typically triggers an electrical or plumbing permit regardless of the shed's overall size, even if the structure itself would otherwise be exempt."
+        "q": "Does a 10x12 shed need a permit?",
+        "a": "A 10x12 shed is 120 square feet, so it sits exactly at the common 120 sq ft limit (the IBC and California wording allows up to and including 120) and well under a 200 sq ft limit. Wiring, plumbing, height, setbacks or how your town measures area can still change the answer."
       },
       {
-        "q": "What happens if I build a shed without a required permit?",
-        "a": "Common consequences include a stop-work order and having to permit the structure after the fact (often at a higher cost), potential gaps in homeowners insurance coverage for an unpermitted structure, and complications during a future home sale or inspection."
+        "q": "Does adding electricity to a shed require a permit?",
+        "a": "Usually yes. Electrical, plumbing and mechanical work generally need their own permits even when the shed structure itself is exempt from a building permit by size."
       }
+    ],
+    "also_link_from": [
+      "permitpal",
+      "my-shed-plans",
+      "fitmyshed-plans"
     ]
   },
   {
