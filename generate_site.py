@@ -271,7 +271,7 @@ nav.main{display:flex;gap:18px;font-size:15px;font-weight:600}
 nav.main a{color:var(--muted)}nav.main a:hover{color:var(--ink);text-decoration:none}
 @media(max-width:640px){header.site{position:static}header.site .row{flex-direction:column;align-items:flex-start;height:auto;padding-top:10px;padding-bottom:10px;gap:8px}
   nav.main{gap:8px 14px;font-size:14px;flex-wrap:wrap}.logo{font-size:17px}
-  table.cmp{display:block;overflow-x:auto}}
+  table.cmp,article table{display:block;overflow-x:auto}}
 .hero{background:linear-gradient(180deg,var(--soft),#fff);border-bottom:1px solid var(--line);padding:54px 0 40px}
 .hero h1{font-size:40px;line-height:1.12;margin:0 0 12px;letter-spacing:-.02em}
 .hero p{font-size:19px;color:var(--muted);margin:0;max-width:640px}
@@ -321,9 +321,9 @@ footer.site .row{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;padding:3
 footer.site h4{margin:0 0 8px;font-size:14px}
 footer.site a{color:var(--muted);display:block;font-size:14px;margin:3px 0}
 footer .fine{font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding:14px 0}
-table.cmp{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-table.cmp th,table.cmp td{border:1px solid var(--line);padding:9px 11px;text-align:left}
-table.cmp th{background:var(--soft)}
+table.cmp,article table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+table.cmp th,table.cmp td,article th,article td{border:1px solid var(--line);padding:9px 11px;text-align:left}
+table.cmp th,article th{background:var(--soft)}
 """
 
 
