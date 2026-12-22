@@ -612,7 +612,12 @@ def render_guide(guide, config, roundups, by_id):
     # soft recommendation CTA to the related product
     rec = ""
     rp = by_id.get(guide.get("related_product_id"))
-    if rp:
+    if rp and guide.get("review_link_only"):
+        # product we couldn't verify: point to the review, not straight to the seller
+        rec = (f'<div class="cta-box"><strong>Looking at coop or project plans?</strong> Read what we could and '
+               f'couldn\'t confirm first.<br><a class="btn ghost" href="{slugify(rp["name"])}.html">'
+               f'{e(rp["name"])} review</a></div>')
+    elif rp:
         rslug = slugify(rp["name"])
         rec = (f'<div class="cta-box"><strong>Our top pick for this:</strong> '
                f'{e(rp["name"])}<br><a class="btn" href="{e(rp["affiliate_url"])}" rel="nofollow sponsored" '

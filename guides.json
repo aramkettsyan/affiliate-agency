@@ -2807,30 +2807,33 @@
   },
   {
     "id": "how-much-space-do-chickens-need-in-coop",
-    "title": "How Much Space Do Chickens Need in a Coop? Square Feet Per Hen",
-    "summary": "Indoor and run space per chicken by breed type, example coop sizes for common flock sizes, and signs your coop is too small.",
+    "title": "How Much Space Do Chickens Need? Coop Size Chart by Number of Hens",
+    "summary": "Plan 4 sq ft of coop floor and 10 sq ft of run per hen. Size charts for 3 to 12 hens, how many fit in a 4x8 or 8x8 coop, and why advice differs.",
     "keywords": [
       "how much space do chickens need in a coop",
       "square feet per chicken coop",
       "how big should a chicken coop be",
-      "chicken run size per chicken"
+      "chicken run size per chicken",
+      "how many chickens fit in a 4x8 coop",
+      "chicken coop size chart"
     ],
     "related_product_id": "build-a-chicken-coop",
     "date": "2026-10-17",
     "faqs": [
       {
         "q": "How many square feet per chicken do you need in a coop?",
-        "a": "Plan about 3 to 4 square feet of indoor floor space per standard-size hen, at least 4 for large breeds, and about 2 for bantams with outdoor access."
+        "a": "Plan on 4 square feet of floor per standard-size hen with access to a run. Oregon State Extension recommends 8 to 10 square feet per bird if there is no outdoor access."
       },
       {
-        "q": "How big should a chicken run be?",
-        "a": "A common minimum is 8 to 10 square feet of run per bird. Larger is better, especially if the run is bare dirt that turns muddy."
+        "q": "How many chickens can fit in a 4x8 coop?",
+        "a": "About 6 standard hens with a run. A 4x8 coop built with 2x4 walls has roughly 25 square feet of floor inside the studs. If the inside itself measures 4x8 feet, it fits 8."
       },
       {
         "q": "How big a coop do I need for 6 chickens?",
-        "a": "About 24 square feet indoors (for example 4 ft by 6 ft) at 4 square feet per hen, with a run of roughly 48 to 60 square feet."
+        "a": "About 24 square feet inside, such as 4 by 6 feet, plus a 60 square foot run, 5 feet of roost bar and 2 nest boxes."
       }
-    ]
+    ],
+    "review_link_only": true
   },
   {
     "id": "why-does-my-cat-bite-me-while-petting",
