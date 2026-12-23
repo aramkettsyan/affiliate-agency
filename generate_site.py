@@ -212,7 +212,12 @@ def faqs_for(product):
                  f"{name} is sold through ClickBank, an established online retailer that handles the payment "
                  f"and refund requests. That covers the order itself. It doesn't prove the vendor's marketing "
                  f"claims, so check what is included on the order page and note the refund deadline."))
-    faqs.append((f"Does {name} have a money-back guarantee?",
+    # "guarantee" in products.json overrides the ClickBank default when the seller states different terms
+    if product.get("guarantee"):
+        faqs.append((f"Does {name} have a money-back guarantee?",
+                     f"{product['guarantee']}. Confirm the refund period on the order page before you pay."))
+    else:
+        faqs.append((f"Does {name} have a money-back guarantee?",
                  f"Yes. Because {name} is sold via ClickBank, it comes with ClickBank's standard "
                  f"60-day money-back guarantee, so you can request a refund within 60 days if it "
                  f"isn't right for you."))
@@ -436,7 +441,7 @@ def product_card(product):
 def cta_button(product, label=None):
     label = label or f'Visit the official {product["name"]} page →'
     price = product.get("price", "")
-    price_html = f'<div class="price">Pricing: {e(price)} · 60-day money-back guarantee via ClickBank</div>' if price else ""
+    price_html = f'<div class="price">Pricing: {e(price)} · {e(product.get("guarantee", "60-day money-back guarantee via ClickBank"))}</div>' if price else ""
     return (f'<div class="cta-box"><a class="btn" href="{e(product["affiliate_url"])}" '
             f'rel="nofollow sponsored" target="_blank">{e(label)}</a>{price_html}</div>')
 
@@ -614,7 +619,7 @@ def render_guide(guide, config, roundups, by_id):
     rp = by_id.get(guide.get("related_product_id"))
     if rp and guide.get("review_link_only"):
         # product we couldn't verify: point to the review, not straight to the seller
-        rec = (f'<div class="cta-box"><strong>Looking at coop or project plans?</strong> Read what we could and '
+        rec = (f'<div class="cta-box"><strong>{e(guide.get("review_link_text", "Looking at coop or project plans?"))}</strong> Read what we could and '
                f'couldn\'t confirm first.<br><a class="btn ghost" href="{slugify(rp["name"])}.html">'
                f'{e(rp["name"])} review</a></div>')
     elif rp:
