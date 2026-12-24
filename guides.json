@@ -982,30 +982,38 @@
   },
   {
     "id": "fix-wobbly-table-leg-after-tightening-bolts",
-    "title": "Why Does My Table Leg Still Wobble After Tightening the Bolts?",
-    "summary": "A wobble that survives tightened bolts almost always traces to one of four causes — an uneven floor, mismatched leg lengths, a stripped screw hole, or a failed glue joint — and each one has its own fix.",
+    "title": "Table Leg Still Wobbles After Tightening the Bolts? How to Fix It",
+    "summary": "Table still wobbles with tight bolts? Tell rocking from swaying, find the short leg, and fix a stripped hole, loose hanger bolt or failed glue joint.",
     "keywords": [
-      "why does my table leg wobble after tightening",
-      "how to fix a wobbly table leg permanently",
       "table still wobbles after tightening bolts",
-      "table leg loose even after tightening screws"
+      "how to fix a wobbly table leg",
+      "table leg bolt keeps spinning",
+      "stripped hanger bolt table leg",
+      "which table leg is short"
     ],
     "related_product_id": "furniture-craft-plans",
     "date": "2026-08-06",
     "faqs": [
       {
-        "q": "Why does my table still wobble even though I already tightened every bolt?",
-        "a": "Tightening bolts only fixes a wobble caused by loose hardware. If the real cause is an uneven floor, mismatched leg lengths, a stripped screw hole that spins freely, or a failed glue joint under the apron, tightening already-snug bolts won't change anything, which is why the wobble persists."
+        "q": "Why does my table still wobble after I tightened every bolt?",
+        "a": "Either the floor or the feet aren't level, or a bolt has lost its grip in the wood. If the table rocks from corner to corner, check the floor and leg lengths. If it sways when you push the top, look for a stripped hole, a loose hanger bolt or a failed glue joint."
       },
       {
-        "q": "How do I tell if my floor is causing the wobble instead of the table?",
-        "a": "Move the table to a different spot in the room, or ideally to a different room with a different floor. If the wobble disappears or shifts to a different corner, the floor is uneven, not the table, and the fix is leveling pads or adjustable glides rather than any repair to the table itself."
+        "q": "How do I find which table leg is short?",
+        "a": "Put the table on a surface you know is flat and press down on opposite corners, one pair at a time. The pair that makes it rock is the short pair. Shim the lifted foot, or trim the other two legs a little at a time."
       },
       {
-        "q": "What does a stripped screw hole feel like when you try to fix a wobbly table?",
-        "a": "A screw or bolt in a stripped hole turns smoothly with almost no resistance and never really snugs up, because the wood fibers or threads it needs to grip have worn away. The fix is filling the hole with glue and wood shims, letting it cure fully, then redrilling a pilot hole before reinserting the fastener."
+        "q": "How do I fix a table leg bolt that just spins?",
+        "a": "Take it out, plug the hole with a glued dowel or two-part epoxy, and let it cure fully. Then drill a new pilot hole and drive the bolt in straight. A 5/16 inch hanger bolt needs a 1/4 inch pilot hole in hardwood."
       }
-    ]
+    ],
+    "also_link_from": [
+      "fix-loose-wood-glue-joint",
+      "upcycle-furniture-without-sanding",
+      "furniture-craft-plans"
+    ],
+    "review_link_only": true,
+    "review_link_text": "Thinking of building a new table instead?"
   },
   {
     "id": "electric-bill-high-when-no-one-home",
