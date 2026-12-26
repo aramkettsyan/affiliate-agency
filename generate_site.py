@@ -132,6 +132,7 @@ VIS = _optional_json("visibility.json", {})          # which pages stay out of G
 TOPICS = _optional_json("topics.json", [])           # woodworking/DIY hub sections (the site's main subject)
 HIDDEN = set(VIS.get("noindex_products", []))
 HIDDEN_ROUNDUPS = set(VIS.get("noindex_roundups", []))
+HIDDEN_GUIDES = set(VIS.get("noindex_guides", []))
 CANONICAL_TO = VIS.get("canonical_to", {})
 
 
@@ -452,7 +453,8 @@ ALL_PRODUCTS = []
 
 def render_article(product, config, roundups, related):
     slug = slugify(product["name"])
-    canonical = f"{config['base_url'].rstrip('/')}/{CANONICAL_TO.get(slug, slug)}.html"
+    page_slug = slug if product["id"] in HIDDEN else CANONICAL_TO.get(slug, slug)
+    canonical = f"{config['base_url'].rstrip('/')}/{page_slug}.html"
     first_date, last_date = content_dates(f"content/{product['id']}.html")
     emoji, color = icon_for(product)
     body_inner = article_body(product, config)
@@ -481,6 +483,8 @@ def render_article(product, config, roundups, related):
     rg = [g for g in GUIDES_ALL if g.get("related_product_id") == product["id"]
           or (g.get("related_product_id") in _bid and slugify(_bid[g["related_product_id"]]["name"]) == slugify(product["name"]))
           or product["id"] in g.get("also_link_from", [])]
+    if product["id"] not in HIDDEN:
+        rg = [g for g in rg if g["id"] not in HIDDEN_GUIDES]
     if rg:
         rel_html += ('<div class="related"><div class="section-title"><h2>Related guides</h2></div><ul>'
                      + "".join(f'<li><a href="{e(g["id"])}.html">{e(g["title"])}</a></li>' for g in rg) + '</ul></div>')
@@ -523,7 +527,8 @@ def render_article(product, config, roundups, related):
 
 
 def render_roundup(roundup, by_id, config, roundups):
-    items = [by_id[p] for p in roundup["product_ids"] if p in by_id]
+    items = [by_id[p] for p in roundup["product_ids"]
+             if p in by_id and (p not in HIDDEN or roundup["id"] in HIDDEN_ROUNDUPS)]
     canonical = f"{config['base_url'].rstrip('/')}/{roundup['id']}.html"
     crumb = (f'<div class="crumb"><a href="index.html">Home</a> › '
              f'<a href="best-guides.html">Best Guides</a> › {e(roundup["title"].split(" (")[0])}</div>')
@@ -624,7 +629,7 @@ def render_guide(guide, config, roundups, by_id):
                f'{e(rp["name"])} review</a></div>')
     elif rp:
         rslug = slugify(rp["name"])
-        rec = (f'<div class="cta-box"><strong>Our top pick for this:</strong> '
+        rec = (f'<div class="cta-box"><strong>Related product (we haven\'t tested it):</strong> '
                f'{e(rp["name"])}<br><a class="btn" href="{e(rp["affiliate_url"])}" rel="nofollow sponsored" '
                f'target="_blank">Check {e(rp["name"])} →</a> &nbsp; '
                f'<a class="btn ghost" href="{rslug}.html">Read our full review</a></div>')
@@ -636,7 +641,8 @@ def render_guide(guide, config, roundups, by_id):
               and (gid in g.get("also_link_from", []) or g["id"] in guide.get("also_link_from", []))]
     same_product = [g for g in GUIDES_ALL if g["id"] != gid and g not in linked
                     and g.get("related_product_id") == guide.get("related_product_id")]
-    others = (linked[::-1] + same_product[::-1])[:4]
+    others = [g for g in linked[::-1] + same_product[::-1]
+              if g["id"] not in HIDDEN_GUIDES or gid in HIDDEN_GUIDES][:4]
     more = ""
     if others:
         more = ('<div class="related"><div class="section-title"><h2>More guides on this topic</h2></div><ul>'
@@ -664,7 +670,7 @@ def render_guide(guide, config, roundups, by_id):
     return gid, page_shell(config, roundups, title=title, description=guide.get("summary", "")[:155],
                            canonical=canonical, body=body,
                            schema_objs=[article_schema, faq_schema(faqs), crumb_schema],
-                           image=guide_img)
+                           image=guide_img, noindex=gid in HIDDEN_GUIDES)
 
 
 def guide_card(g):
@@ -707,29 +713,46 @@ def render_all_reviews(products, config, roundups):
                                 for s, n in sorted(seen.items(), key=lambda x: x[1].lower())) + "</ul>"
     cats = {}
     for p in products:
-        if p["id"] not in HIDDEN:
+        if p["id"] not in HIDDEN and slugify(p["name"]) not in CANONICAL_TO:
             cats.setdefault(p.get("category", "Other"), []).append(p)
     body = ('<div class="crumb"><a href="index.html">Home</a> › Reviews</div><h1>All Reviews</h1>'
-            '<p style="font-size:19px;color:var(--muted)">Every product page on the site, by category. Most are '
+            '<p style="font-size:19px;color:var(--muted)">Our fuller reviews, by category. Most are '
             'summaries of public information, not hands-on tests.</p><article>'
             + "".join(f'<h2>{e(c)}</h2>{listing(i)}' for c, i in sorted(cats.items(), key=lambda x: -len(x[1])))
-            + '<h2>Astrology, manifestation and alternative-energy offers</h2><p>We list these for completeness. '
-            'Treat readings as entertainment, and be very skeptical of any device said to make free energy.</p>'
-            + listing([p for p in products if p["id"] in HIDDEN]) + '</article>')
+            + '<p><a href="archive.html">Older short summaries and off-topic pages →</a></p></article>')
     return page_shell(config, roundups, title=f'All Reviews | {config["site_name"]}',
-                      description="Every product review on the site, listed by category.",
+                      description="Reviews of woodworking plans and home, garden and pet guides, listed by category.",
                       canonical=canonical, body=body, og_type="website")
+
+
+def render_archive(products, guides, config, roundups):
+    """Everything kept live but out of search, so readers with old links can still find it."""
+    canonical = f"{config['base_url'].rstrip('/')}/archive.html"
+    seen = {slugify(p["name"]): p["name"] for p in products if p["id"] in HIDDEN}
+    items = sorted(seen.items(), key=lambda x: x[1].lower())
+    old = [(g["id"], g["title"]) for g in guides if g["id"] in HIDDEN_GUIDES]
+
+    def listing(rows):
+        return "<ul>" + "".join(f'<li><a href="{s}.html">{e(n)}</a></li>' for s, n in rows) + "</ul>"
+    body = ('<div class="crumb"><a href="index.html">Home</a> › <a href="all-reviews.html">Reviews</a> › Archive</div>'
+            '<h1>Archive</h1><p style="font-size:19px;color:var(--muted)">Short product summaries and older articles '
+            'outside our main subjects. We no longer update most of these. Treat readings as entertainment, be very '
+            'skeptical of any device said to make free energy, and see a professional about health questions.</p>'
+            f'<article><h2>Product summaries</h2>{listing(items)}<h2>Older articles</h2>{listing(old)}</article>')
+    return page_shell(config, roundups, title=f'Archive | {config["site_name"]}',
+                      description="Older short summaries and off-topic articles.",
+                      canonical=canonical, body=body, og_type="website", noindex=True)
 
 
 def render_guides_index(guides, config, roundups):
     canonical = f"{config['base_url'].rstrip('/')}/guides.html"
     in_topics = {gid for tp in TOPICS for gid in tp["guides"]}
-    rest = [g for g in reversed(guides) if g["id"] not in in_topics]
+    rest = [g for g in reversed(guides) if g["id"] not in in_topics and g["id"] not in HIDDEN_GUIDES]
     cards = "".join(guide_card(g) for g in rest)
     body = ('<div class="crumb"><a href="index.html">Home</a> › Guides</div>'
             '<h1>Guides &amp; How-Tos</h1>'
             '<p style="font-size:19px;color:var(--muted)">Practical, plain-English answers to the questions '
-            'people actually ask &mdash; with our honest product picks where they help.</p>'
+            'people actually ask &mdash; with links to related products where they help.</p>'
             + topic_sections(guides)
             + '<div class="section-title"><h2>Other how-to guides</h2></div>'
             + (f'<div class="grid">{cards}</div>' if cards else
@@ -745,8 +768,8 @@ def render_about(config, roundups):
 <h1>About {e(config['site_name'])}</h1>
 <p style="font-size:19px;color:var(--muted)">{e(config['site_tagline'])}.</p>
 <p>{e(config['site_name'])} focuses on woodworking and DIY: fixing common problems, setting up a small
-workshop, and deciding whether a set of plans is worth paying for. We also keep older guides and reviews on
-other topics.</p>
+workshop, and deciding whether a set of plans is worth paying for. We also cover garden, home and pet problems.
+Older pages on other topics are in the <a href="archive.html">archive</a>.</p>
 <h2>How our reviews work</h2>
 <ul>
 <li><strong>Most reviews are not hands-on tests.</strong> They summarise public information such as the vendor's
@@ -778,7 +801,7 @@ def render_index(products, config, roundups, by_id):
                      f'<p>{e(r["intro"][:150].rsplit(" ", 1)[0])}…</p>'
                      f'<a class="btn ghost block" href="{r["id"]}.html">Compare picks</a></div>')
     in_topics = {gid for tp in TOPICS for gid in tp["guides"]}
-    latest = [g for g in reversed(GUIDES_ALL) if g["id"] not in in_topics][:6]
+    latest = [g for g in reversed(GUIDES_ALL) if g["id"] not in in_topics and g["id"] not in HIDDEN_GUIDES][:6]
 
     body = (f'<div class="disclosure">{e(config["affiliate_disclosure"])}</div>'
             + topic_sections(GUIDES_ALL)
@@ -860,14 +883,18 @@ def main():
     for g in guides:
         gid, page = render_guide(g, config, roundups, by_id)
         (PUBLIC / f"{gid}.html").write_text(page, encoding="utf-8")
-        urls.append(f"{config['base_url'].rstrip('/')}/{gid}.html")
-        lastmods[urls[-1]] = max(content_dates(f"content/guides/{gid}.html")[1], g.get("date", TODAY))
+        if gid not in HIDDEN_GUIDES:
+            urls.append(f"{config['base_url'].rstrip('/')}/{gid}.html")
+            lastmods[urls[-1]] = max(content_dates(f"content/guides/{gid}.html")[1], g.get("date", TODAY))
         print(f"  + {gid}.html (guide)")
 
     # static pages
     (PUBLIC / "best-guides.html").write_text(render_best_guides(roundups, config), encoding="utf-8")
     (PUBLIC / "woodworking.html").write_text(render_woodworking(config, roundups, guides, by_id), encoding="utf-8")
     (PUBLIC / "all-reviews.html").write_text(render_all_reviews(products, config, roundups), encoding="utf-8")
+    (PUBLIC / "archive.html").write_text(render_archive(products, guides, config, roundups), encoding="utf-8")
+    if config.get("indexnow_key"):  # proves ownership to Bing etc.; used by indexnow.py
+        (PUBLIC / f"{config['indexnow_key']}.txt").write_text(config["indexnow_key"], encoding="utf-8")
     (PUBLIC / "guides.html").write_text(render_guides_index(guides, config, roundups), encoding="utf-8")
     (PUBLIC / "about.html").write_text(render_about(config, roundups), encoding="utf-8")
     (PUBLIC / "index.html").write_text(render_index(products, config, roundups, by_id), encoding="utf-8")
