@@ -314,7 +314,7 @@ h3{font-size:18px;margin:1.2em 0 .3em}
 .cta-box{background:linear-gradient(135deg,#f0f7ff,#eefcfb);border:1px solid var(--line);border-radius:var(--radius);
   padding:20px;margin:22px 0;text-align:center}
 .cta-box .price{font-size:13px;color:var(--muted);margin-top:8px}
-article p,article ul{font-size:17px}article li{margin:.2em 0}
+article p,article ul,article ol{font-size:17px}article li{margin:.2em 0}
 .faqs{margin-top:30px;border-top:1px solid var(--line);padding-top:8px}
 .faq{padding:14px 0;border-bottom:1px solid var(--line)}.faq h3{margin:0 0 4px}.faq p{margin:0;color:var(--muted)}
 .related{margin-top:34px}

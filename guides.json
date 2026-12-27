@@ -955,30 +955,40 @@
   },
   {
     "id": "upcycle-furniture-without-sanding",
-    "title": "How to Upcycle Old Furniture Without Sanding (5 Methods That Actually Work)",
-    "summary": "Sanding exists to help paint grip a slick surface — here are five no-sand alternatives (deglosser, bonding primer, chalk paint, gel stain) plus how to know when a little sanding is still worth it.",
+    "title": "How to Paint Furniture Without Sanding (and When You Can't)",
+    "summary": "Clean it, use a bonding primer, then paint. See which primer or paint suits wood, laminate and dark stains, with drying times and lead safety.",
     "keywords": [
-      "how to upcycle furniture without sanding",
-      "restore old furniture without sanding",
+      "how to paint furniture without sanding",
       "paint furniture without sanding",
-      "upcycle furniture beginner guide"
+      "bonding primer for furniture",
+      "paint laminate furniture without sanding",
+      "gel stain without sanding",
+      "does liquid sandpaper work"
     ],
     "related_product_id": "trash-to-treasure-upcycling",
     "date": "2026-08-05",
     "faqs": [
       {
         "q": "Can you really paint furniture without sanding it first?",
-        "a": "Yes, in most cases. Sanding is meant to rough up a glossy surface so paint can grip it, but a deglosser (liquid sandpaper) combined with a bonding primer accomplishes the same thing chemically, letting you skip sanding on intact, non-peeling finishes."
+        "a": "Yes, if the old finish is sound. Clean off grease and wax, then use a bonding primer whose label says it works on glossy surfaces without sanding. Peeling paint has to be removed first, and old paint should be checked for lead before you sand or scrape it."
       },
       {
-        "q": "Do I need a primer if I use chalk-style or mineral paint?",
-        "a": "Often not, since many chalk-style and mineral paints are formulated to bond to existing finishes without a primer step. It varies by product, so check the specific paint's label, and use a bonding primer anyway on very glossy lacquer for extra insurance."
+        "q": "What primer do I use to paint furniture without sanding?",
+        "a": "Use a shellac-based primer such as Zinsser B-I-N for dark wood, knots or stains. It can be recoated in 45 minutes and reaches full adhesion in 1 to 3 days. A water-based bonding primer such as Insl-X Stix is slower, at 3 to 4 hours between coats."
       },
       {
-        "q": "When should I sand furniture even if I'm trying to avoid it?",
-        "a": "Sand at least the problem areas if the existing finish is peeling or flaking, if the piece has deep gouges or water damage that need filling and leveling, or if the lacquer is extremely glossy — a light scuff-sand there plus a bonding primer everywhere else is usually enough."
+        "q": "Can you use gel stain without sanding?",
+        "a": "It's risky. General Finishes says existing finishes need cleaning and sanding before its gel stain, and that the finish may fail if you skip that step. A light pass with a 220 to 320 grit sponge is enough, so you don't need to strip the wood."
       }
-    ]
+    ],
+    "also_link_from": [
+      "fix-loose-wood-glue-joint",
+      "why-is-my-stain-blotchy-on-pine",
+      "how-to-price-woodworking-projects-to-sell",
+      "what-finish-is-safe-for-wooden-toys"
+    ],
+    "review_link_only": true,
+    "review_link_text": "Looking for upcycling project ideas?"
   },
   {
     "id": "fix-wobbly-table-leg-after-tightening-bolts",
