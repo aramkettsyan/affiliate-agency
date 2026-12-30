@@ -1072,29 +1072,37 @@
   },
   {
     "id": "diy-cnc-router-cost-breakdown",
-    "title": "How Much Does It Cost to Build a DIY CNC Router? A Real Budget Breakdown",
-    "summary": "DIY CNC router costs range from $200 to $5,000+ depending on work area and motion-system quality — here's a line-item breakdown of where the money actually goes, plus the hidden costs most estimates skip.",
+    "title": "How Much Does a DIY CNC Router Cost? Real Parts Prices",
+    "summary": "A sheet-size LowRider build runs about $770 to $1,200 with a table. See a priced parts list, PrintNC costs, forgotten extras and when buying is cheaper.",
     "keywords": [
       "how much does it cost to build a diy cnc router",
       "diy cnc router cost",
-      "cheapest way to build a cnc machine",
-      "diy cnc router budget breakdown"
+      "is it cheaper to build or buy a cnc router",
+      "lowrider v4 cnc cost",
+      "printnc cost",
+      "diy cnc router parts list"
     ],
     "related_product_id": "diy-smart-saw",
     "date": "2026-08-09",
     "faqs": [
       {
         "q": "Is it cheaper to build a CNC router or buy one?",
-        "a": "For a small hobby machine, building is usually cheaper — a $500-$900 DIY build beats the $1,200+ starting price of a comparable small commercial router. The gap narrows once you're building a mid-size machine with a real spindle and precision rails, where a $1,500-$2,000 DIY build can end up close to a used commercial unit once your own time is factored in."
+        "a": "For a small machine, buying is usually cheaper: desktop routers start at about $269. For cutting half or full plywood sheets, building is cheaper. A LowRider v4 with a table comes to roughly $1,000 to $1,200, while a Shapeoko 5.1 Pro 4x4 starts at $3,800."
       },
       {
-        "q": "What's the biggest hidden cost in a DIY CNC router build?",
-        "a": "Consumable bits, dust collection, and wasted material while learning feeds and speeds are the most commonly underestimated costs. None of them show up on a parts list, but they add up quickly during the first few months of use."
+        "q": "What is the cheapest DIY CNC router that can cut plywood sheets?",
+        "a": "The LowRider v4 is one of the cheapest well-documented options. Its designer puts the full kit at about $650, or just over $400 if you print the plastic parts, plus about $120 for a router and the cost of a table."
       },
       {
-        "q": "Is a CNC router kit worth the extra cost over sourcing parts yourself?",
-        "a": "For first-time builders, often yes. Kits typically cost 20-40% more than sourcing the same parts individually, but the parts are already matched to each other, which avoids the mismatched-component problems (like an underpowered stepper motor or wrong belt pitch) that commonly trip up scratch builds."
+        "q": "How much does a PrintNC cost to build?",
+        "a": "The PrintNC project says machines have been built for $1,500 to more than $3,000. Size, local steel prices, shipping, import fees and the electronics you choose make the difference."
       }
+    ],
+    "review_link_only": true,
+    "review_link_text": "Thinking of buying a CNC build guide?",
+    "also_link_from": [
+      "one-car-garage-woodworking-shop-layout",
+      "how-to-choose-next-woodworking-project"
     ]
   },
   {
